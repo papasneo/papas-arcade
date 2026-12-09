@@ -1,5 +1,43 @@
 {
  "built": "2026-12-10",
+ "claude_artifacts": [
+  {
+   "badge": "NEW",
+   "description": "刀を手に、妖怪たちが待つ戦場へ。派手な斬撃で駆け抜ける、和風アクション。",
+   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
+   "genre": "無双アクション",
+   "genres": [
+    "ACTION",
+    "無双アクション",
+    "3D"
+   ],
+   "image": "assets/hyakki-rush.jpg",
+   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/hyakki-rush.jpg (portrait 1044x1536, composited onto blurred 800x450 landscape)",
+   "platform": "Claude Artifact",
+   "slug": "hyakki-rush",
+   "tagline": "UNLEASH YOUR POWER",
+   "title": "妖怪百鬼ラッシュ",
+   "url": "https://claude.ai/artifact/JavzTH5TiDeoGGLpdE5ueg"
+  },
+  {
+   "badge": "NEW",
+   "description": "行動を記録し、分身と力を合わせる。庭園に隠された仕掛けを、ひらめきで解き明かそう。",
+   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
+   "genre": "分身パズル",
+   "genres": [
+    "PUZZLE",
+    "分身パズル",
+    "3D"
+   ],
+   "image": "assets/echo-garden.jpg",
+   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/echo-garden.jpg (portrait 1036x1536, composited onto blurred 800x450 landscape)",
+   "platform": "Claude Artifact",
+   "slug": "echo-garden",
+   "tagline": "THINK BEYOND THE MOMENT",
+   "title": "ECHO GARDEN",
+   "url": "https://claude.ai/artifact/5ZmyGtyPQJ2GAMfatJJcok"
+  }
+ ],
  "featured": [
   {
    "description": "画面を長押しで上昇、はなすと下降。梅田から30,000km先のオーロラをめざすフライトアクション。きせかえ・強化と、週替わり＆総合ランキングつき。",
@@ -10,44 +48,6 @@
    "slug": "patapata-satoko",
    "title": "ぱたぱたさとこ",
    "url": "https://papasneo.github.io/patapata-satoko/"
-  }
- ],
- "claude_artifacts": [
-  {
-   "slug": "hyakki-rush",
-   "title": "妖怪百鬼ラッシュ",
-   "url": "https://claude.ai/artifact/JavzTH5TiDeoGGLpdE5ueg",
-   "genre": "無双アクション",
-   "genres": [
-    "ACTION",
-    "無双アクション",
-    "3D"
-   ],
-   "tagline": "UNLEASH YOUR POWER",
-   "description": "刀を手に、妖怪たちが待つ戦場へ。派手な斬撃で駆け抜ける、和風アクション。",
-   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
-   "image": "assets/hyakki-rush.jpg",
-   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/hyakki-rush.jpg (portrait 1044x1536, composited onto blurred 800x450 landscape)",
-   "badge": "NEW",
-   "platform": "Claude Artifact"
-  },
-  {
-   "slug": "echo-garden",
-   "title": "ECHO GARDEN",
-   "url": "https://claude.ai/artifact/5ZmyGtyPQJ2GAMfatJJcok",
-   "genre": "分身パズル",
-   "genres": [
-    "PUZZLE",
-    "分身パズル",
-    "3D"
-   ],
-   "tagline": "THINK BEYOND THE MOMENT",
-   "description": "行動を記録し、分身と力を合わせる。庭園に隠された仕掛けを、ひらめきで解き明かそう。",
-   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
-   "image": "assets/echo-garden.jpg",
-   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/echo-garden.jpg (portrait 1036x1536, composited onto blurred 800x450 landscape)",
-   "badge": "NEW",
-   "platform": "Claude Artifact"
   }
  ],
  "in_development": [
@@ -63,8 +63,38 @@
    "url": "https://papasneo.github.io/tokimeki-satoko/"
   }
  ],
- "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots.",
+ "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback.",
  "past_games": [
+  {
+   "description": "SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。",
+   "description_source": "page title + in-page text (browser fetch; only the loading screen text was rendered)",
+   "genre": "",
+   "image": "assets/last-ward.jpg",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (3D rainy hospital street, LAST WARD) — captured from a local mirror of the live site's own files because the live host dropped subresource requests from the headless browser; composited onto blurred 800x450 landscape card",
+   "slug": "last-ward",
+   "title": "LAST WARD — 午前二時の病棟",
+   "url": "https://last-ward-0200.papas.chatgpt.site/game/"
+  },
+  {
+   "description": "電車で隣の席が空いている。乗ってきたあの人は、ここに座る？ 通勤電車から新幹線まで。デュフったら負け。",
+   "description_source": "page title + in-page text (browser fetch)",
+   "genre": "読み合い",
+   "image": "assets/tonakul.jpg",
+   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/tonakuru.jpg (portrait 1053x1536, composited onto blurred 800x450 landscape); replaces generated placeholder",
+   "slug": "tonakul",
+   "title": "隣、来る？",
+   "url": "https://tonakul-dpl3jtyu9glm.edgeone.dev/"
+  },
+  {
+   "description": "限られた100歩で強くなり、北の魔王を倒すRPG。強くなれる。だが、寿命だけは増えない。",
+   "description_source": "page title + in-page text (browser fetch)",
+   "genre": "RPG",
+   "image": "assets/existing-silver.jpg",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen with game map (余命100歩); composited onto blurred 800x450 landscape card",
+   "slug": "existing-silver",
+   "title": "余命100歩 — 呪われた村",
+   "url": "https://existing-silver-vhwaatoy.edgeone.dev/"
+  },
   {
    "description": "ぱぱす渾身のレースゲーム。左右スワイプで移動、右下ボタンでジャンプ。ハイスコアを目指そう！",
    "description_source": "<title> tag from fetched HTML + in-page text",
@@ -87,16 +117,6 @@
    "url": "https://elaborate-green-c1b8okwe.edgeone.dev/"
   },
   {
-   "description": "画面タップでジャンプ、赤い攻撃はスライドでかわすランアクション。欠片を5つ集めると未獲得ギフトを1つ引ける、ガチャ限定ギフト。ボスを倒したらラストスパート！",
-   "description_source": "page title + in-page text (browser fetch 2026-12-10)",
-   "genre": "ランアクション",
-   "image": "assets/electoral-teal.jpg",
-   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (GIFT RUNNER key art, START RUN); composited onto blurred 800x450 landscape card",
-   "slug": "electoral-teal",
-   "title": "GIFT RUNNER - Prototype",
-   "url": "https://electoral-teal-jj0h5ka8.edgeone.dev/"
-  },
-  {
    "description": "長押しスライドでスイーツを落として進化させ、最後の「デコレーションケーキ」完成を目指すパズル。",
    "description_source": "page title + in-page text (browser fetch)",
    "genre": "パズル",
@@ -105,6 +125,17 @@
    "slug": "medical-ivory",
    "title": "ぱぱずぱずるさばいばーず｜タピオカ＆スイーツ v5",
    "url": "https://medical-ivory-u0o3ebck.edgeone.dev/"
+  },
+  {
+   "description": "DEFEND · EVOLVE · SURVIVE。ボス撃破でCP獲得。PHASE 1・STAGE 5突破を目指せ。",
+   "description_source": "page title + in-page text (browser fetch)",
+   "genre": "シューティング",
+   "genre_source": "user label",
+   "image": "assets/simple-aquamarine.jpg",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (BREAK SURVIVOR, MISSION START) — mobile viewport capture; composited onto blurred 800x450 landscape card",
+   "slug": "simple-aquamarine",
+   "title": "BREAK SURVIVOR",
+   "url": "https://simple-aquamarine-jlcyovqa.edgeone.dev/"
   },
   {
    "description": "プレイヤーの癖を覚える追跡者を相手にする3Dゲーム。通路を塞ぐ追跡者は、3発限定のパルス銃で一時的に無力化できる。",
@@ -127,45 +158,14 @@
    "url": "https://enthusiastic-red-jvydcyls.edgeone.dev/"
   },
   {
-   "description": "限られた100歩で強くなり、北の魔王を倒すRPG。強くなれる。だが、寿命だけは増えない。",
-   "description_source": "page title + in-page text (browser fetch)",
-   "genre": "RPG",
-   "image": "assets/existing-silver.jpg",
-   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen with game map (余命100歩); composited onto blurred 800x450 landscape card",
-   "slug": "existing-silver",
-   "title": "余命100歩 — 呪われた村",
-   "url": "https://existing-silver-vhwaatoy.edgeone.dev/"
-  },
-  {
-   "description": "SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。",
-   "description_source": "page title + in-page text (browser fetch; only the loading screen text was rendered)",
-   "genre": "",
-   "image": "assets/last-ward.jpg",
-   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (3D rainy hospital street, LAST WARD) — captured from a local mirror of the live site's own files because the live host dropped subresource requests from the headless browser; composited onto blurred 800x450 landscape card",
-   "slug": "last-ward",
-   "title": "LAST WARD — 午前二時の病棟",
-   "url": "https://last-ward-0200.papas.chatgpt.site/game/"
-  },
-  {
-   "description": "電車で隣の席が空いている。乗ってきたあの人は、ここに座る？ 通勤電車から新幹線まで。デュフったら負け。",
-   "description_source": "page title + in-page text (browser fetch)",
-   "genre": "読み合い",
-   "image": "assets/tonakul.jpg",
-   "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/tonakuru.jpg (portrait 1053x1536, composited onto blurred 800x450 landscape); replaces generated placeholder",
-   "slug": "tonakul",
-   "title": "隣、来る？",
-   "url": "https://tonakul-dpl3jtyu9glm.edgeone.dev/"
-  },
-  {
-   "description": "DEFEND · EVOLVE · SURVIVE。ボス撃破でCP獲得。PHASE 1・STAGE 5突破を目指せ。",
-   "description_source": "page title + in-page text (browser fetch)",
-   "genre": "シューティング",
-   "genre_source": "user label",
-   "image": "assets/simple-aquamarine.jpg",
-   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (BREAK SURVIVOR, MISSION START) — mobile viewport capture; composited onto blurred 800x450 landscape card",
-   "slug": "simple-aquamarine",
-   "title": "BREAK SURVIVOR",
-   "url": "https://simple-aquamarine-jlcyovqa.edgeone.dev/"
+   "description": "画面タップでジャンプ、赤い攻撃はスライドでかわすランアクション。欠片を5つ集めると未獲得ギフトを1つ引ける、ガチャ限定ギフト。ボスを倒したらラストスパート！",
+   "description_source": "page title + in-page text (browser fetch 2026-12-10)",
+   "genre": "ランアクション",
+   "image": "assets/electoral-teal.jpg",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (GIFT RUNNER key art, START RUN); composited onto blurred 800x450 landscape card",
+   "slug": "electoral-teal",
+   "title": "GIFT RUNNER - Prototype",
+   "url": "https://electoral-teal-jj0h5ka8.edgeone.dev/"
   }
  ],
  "site": "Papas Arcade"
