@@ -265,6 +265,8 @@ footer>div{text-align:right}
       <button class="tab" type="button" data-filter="シューティング">シューティング</button>
       <button class="tab" type="button" data-filter="レース">レース</button>
       <button class="tab" type="button" data-filter="音ゲー">音ゲー</button>
+      <button class="tab" type="button" data-filter="RPG">RPG</button>
+      <button class="tab" type="button" data-filter="ホラー">ホラー</button>
       <button class="tab" type="button" data-filter="その他">その他</button>
     </div>
   </div>
@@ -400,11 +402,12 @@ footer>div{text-align:right}
     </div>
     <div class="grid">
 
-      <article class="card" data-genre="その他">
+      <article class="card" data-genre="ホラー">
         <img src="assets/last-ward.jpg" alt="LAST WARD" loading="lazy">
         <div class="body">
           <h3>LAST WARD — 午前二時の病棟</h3>
           <p>SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。</p>
+          <div class="tags"><span>3Dサバイバルホラー</span></div>
           <a class="play" href="https://last-ward-0200.papas.chatgpt.site/game/">LAST WARDで遊ぶ <span aria-hidden="true">＋</span></a>
         </div>
       </article>
@@ -419,7 +422,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card" data-genre="その他">
+      <article class="card" data-genre="RPG">
         <img src="assets/existing-silver.jpg" alt="余命100歩" loading="lazy">
         <div class="body">
           <h3>余命100歩 — 呪われた村</h3>
@@ -469,7 +472,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card" data-genre="シューティング">
+      <article class="card" data-genre="ホラー">
         <img src="assets/personal-bronze.jpg" alt="Adaptive Hunter" loading="lazy">
         <div class="body">
           <h3>Adaptive Hunter v0.9 — Three Shot Pulse Gun</h3>
@@ -522,7 +525,7 @@ footer>div{text-align:right}
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
 /* genre filter tabs */
 (function(){
-  var NAMED = ['アクション','パズル','シューティング','レース','音ゲー'];
+  var NAMED = ['アクション','パズル','シューティング','レース','音ゲー','RPG','ホラー'];
   var tabs = document.querySelectorAll('.tab[data-filter]');
   var cards = document.querySelectorAll('[data-genre]');
   var sections = document.querySelectorAll('main section.section');
