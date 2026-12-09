@@ -50,6 +50,25 @@
    "url": "https://papasneo.github.io/patapata-satoko/"
   }
  ],
+ "first_game": [
+  {
+   "description": "Papasが人生で初めてAIと作ったゲーム（制作期間 約2か月、調整を重ねた力作）。攻撃は自動、移動はスマホ：画面ドラッグ／PC：WASD・矢印キー。ボスを倒してUPポイントをゲットし、キャラ・武器・パッシブをアンロック。2人バトルモード搭載。",
+   "description_source": "game page <title> + in-page text (fetched HTML 2026-12-10): 'Slime Adventure / Arcadia Fantasy Chronicle / produced by Papas', how-to text, BOSS 1/9 HUD; production story (first AI game, ~2 months) from the user",
+   "genre": "ファンタジーアクション",
+   "genres": [
+    "THE FIRST GAME",
+    "ファンタジーアクション",
+    "2人バトルモード"
+   ],
+   "honor": "ユーザーの人生初のAIゲーム。約2か月の制作期間をかけた力作で、みんなに遊んでもらったことが Papas Arcade の原点。",
+   "image": "assets/juicy-plum.jpg",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (Slime Adventure — Arcadia Fantasy Chronicle, produced by Papas); composited onto blurred 800x450 landscape card",
+   "slug": "juicy-plum",
+   "tagline": "SLIME ADVENTURE — ARCADIA FANTASY CHRONICLE",
+   "title": "スライムの冒険",
+   "url": "https://juicy-plum-pnd8y8tncv-30mzwhxa9m.edgeone.app/"
+  }
+ ],
  "in_development": [
   {
    "description": "同じ職場の同僚・さとことの恋愛シミュレーション。24ターン／エンディング6種。現在も開発中です。",
@@ -63,7 +82,7 @@
    "url": "https://papasneo.github.io/tokimeki-satoko/"
   }
  ],
- "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback.",
+ "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback. 2026-12-10 update 4: added 'first_game' section — スライムの冒険 (juicy-plum), the user's first-ever AI-made game (~2 months of work), given its own honors section 'THE FIRST GAME — 原点' between 開発中 and 過去のゲーム達, with a real title-screen screenshot. Total entries: 15.",
  "past_games": [
   {
    "description": "SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。",
