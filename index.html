@@ -106,6 +106,19 @@ h2{font-size:clamp(27px,3vw,43px); letter-spacing:-.045em; line-height:1.45; mar
 .game-green .game-title{background:#c6e8d5}
 .game-violet .game-title{background:#c4b3f0}
 .game-lime .game-title{background:var(--lime)}
+.game-pink .game-title{background:#ffb3d9}
+/* ---------- genre filter tabs ---------- */
+.filterbar{max-width:1440px; margin:auto; padding:10px 6% 0}
+.filterbar .mini-label{display:block; margin-bottom:14px}
+.tabs{display:flex; gap:10px; flex-wrap:wrap}
+.tab{
+  font:inherit; font-size:14px; font-weight:700; letter-spacing:1px; cursor:pointer;
+  background:var(--panel); color:var(--text); border:1px solid #6b7266; border-radius:30px; padding:11px 22px;
+  transition:background .2s, color .2s, border-color .2s;
+}
+.tab:hover{border-color:var(--lime)}
+.tab.active{background:var(--lime); color:#141811; border-color:var(--lime)}
+[hidden]{display:none!important}
 .game-title h3{font-size:32px; line-height:1.2; margin:0; letter-spacing:-.035em; font-weight:900}
 .game-info{padding:36px 42px; background:var(--panel); display:flex; flex-direction:column; align-items:flex-start; justify-content:center}
 .game-info h4{font-size:28px; line-height:1.4; margin:16px 0 0; letter-spacing:-1px}
@@ -211,7 +224,7 @@ footer>div{text-align:right}
   <section class="hero">
     <div class="hero-top">
       <span class="eyebrow">INDEPENDENT GAME STUDIO — PAPAS × AI</span>
-      <span class="edition">COLLECTION 001—015</span>
+      <span class="edition">COLLECTION 001—016</span>
     </div>
 
     <!-- Logo slot: assets/logo.png (ChatGPT-generated) is used when present;
@@ -238,17 +251,30 @@ footer>div{text-align:right}
       <a class="thumbnail" href="#featured"><img src="assets/patapata-satoko.jpg" alt="ぱたぱたさとこのゲーム画面"><span><b>01</b>ぱたぱたさとこ</span></a>
       <a class="thumbnail" href="#new"><img src="assets/hyakki-rush.jpg" alt="妖怪百鬼ラッシュのゲーム画面"><span><b>02</b>妖怪百鬼ラッシュ</span></a>
       <a class="thumbnail" href="#new"><img src="assets/echo-garden.jpg" alt="ECHO GARDENのゲーム画面"><span><b>03</b>ECHO GARDEN</span></a>
-      <a class="thumbnail" href="#first"><img src="assets/juicy-plum.jpg" alt="スライムの冒険のゲーム画面"><span><b>04</b>スライムの冒険</span></a>
-      <a class="thumbnail" href="#past"><img src="assets/last-ward.jpg" alt="LAST WARDのゲーム画面"><span><b>05</b>LAST WARD</span></a>
+      <a class="thumbnail" href="#past"><img src="assets/tonakul.jpg" alt="隣、来る？のゲーム画面"><span><b>04</b>隣、来る？</span></a>
+      <a class="thumbnail" href="#fever"><img src="assets/satoko-fever.jpg" alt="さとこフィーバーのタイトル画面"><span><b>05</b>さとこフィーバー</span></a>
     </div>
   </section>
+
+  <div class="filterbar" id="all-games">
+    <span class="mini-label">GENRE — ジャンルで選ぶ</span>
+    <div class="tabs" role="tablist" aria-label="ジャンルで絞り込む">
+      <button class="tab active" type="button" data-filter="すべて">すべて</button>
+      <button class="tab" type="button" data-filter="アクション">アクション</button>
+      <button class="tab" type="button" data-filter="パズル">パズル</button>
+      <button class="tab" type="button" data-filter="シューティング">シューティング</button>
+      <button class="tab" type="button" data-filter="レース">レース</button>
+      <button class="tab" type="button" data-filter="音ゲー">音ゲー</button>
+      <button class="tab" type="button" data-filter="その他">その他</button>
+    </div>
+  </div>
 
   <section class="section" id="featured">
     <div class="section-head">
       <div><span class="eyebrow">FEATURED</span><h2>イチオシ<span class="count">01</span></h2></div>
       <p>いま一番遊んでほしいやつ。</p>
     </div>
-    <article class="game-card game-violet">
+    <article class="game-card game-violet" data-genre="アクション">
       <div class="game-visual">
         <img class="game-screenshot" src="assets/patapata-satoko.jpg" alt="ぱたぱたさとこのゲーム画面">
         <div class="game-title">
@@ -266,13 +292,36 @@ footer>div{text-align:right}
     </article>
   </section>
 
+  <section class="section" id="fever">
+    <div class="section-head">
+      <div><span class="eyebrow">RHYTHM GAME</span><h2>さとこフィーバー<span class="count">01</span></h2></div>
+      <p>複数のAIと一緒に作った、渾身の音ゲー。全曲オリジナルやで。</p>
+    </div>
+    <article class="game-card game-pink" data-genre="音ゲー">
+      <div class="game-visual">
+        <img class="game-screenshot" src="assets/satoko-fever.jpg" alt="さとこフィーバー（Satoko Fever）のタイトルロゴ">
+        <div class="game-title">
+          <span class="game-number">02 / RHYTHM GAME</span>
+          <h3>さとこフィーバー</h3>
+        </div>
+      </div>
+      <div class="game-info">
+        <span class="mini-label">SATOKO FEVER — NEON LIVE</span>
+        <h4>ペンライトで推せ。<br>全曲、オリジナル。</h4>
+        <p>ペンライトでさとこを推すリズムゲーム。複数のAIを使って作った、ぱぱす渾身の音ゲーやで。収録曲はすべてオリジナル曲で、作詞・作曲はぱぱす×AI。ネオンのステージで、さとこと一緒にフィーバーしよう。</p>
+        <div class="tags"><span>音ゲー</span><span>全曲オリジナル</span><span>作詞・作曲：ぱぱす×AI</span><span>複数のAIで制作</span><span>渾身作</span></div>
+        <a class="button light" href="https://papasneo.github.io/satoko-neon-live/">さとこフィーバーで遊ぶ <span aria-hidden="true">＋</span></a>
+      </div>
+    </article>
+  </section>
+
   <section class="section" id="new">
     <div class="section-head">
       <div><span class="eyebrow">NEW — CLAUDE ARTIFACTS</span><h2>新着ゲーム<span class="count">02</span></h2></div>
       <p>前のポータルから引っ越してきた、Claude Artifacts の 3D 作品2本。新しめの力作やで。</p>
     </div>
 
-    <article class="game-card game-red">
+    <article class="game-card game-red" data-genre="アクション">
       <div class="game-visual">
         <img class="game-screenshot" src="assets/hyakki-rush.jpg" alt="妖怪百鬼ラッシュのゲーム画面" loading="lazy">
         <div class="game-title">
@@ -290,7 +339,7 @@ footer>div{text-align:right}
       </div>
     </article>
 
-    <article class="game-card game-green">
+    <article class="game-card game-green" data-genre="パズル">
       <div class="game-visual">
         <img class="game-screenshot" src="assets/echo-garden.jpg" alt="ECHO GARDENのゲーム画面" loading="lazy">
         <div class="game-title">
@@ -315,7 +364,7 @@ footer>div{text-align:right}
       <p>鋭意制作中。完成までもうちょっと待っててね。</p>
     </div>
     <!-- ときめきさとこメモリアル: image + 開発中 label ONLY (user instruction) -->
-    <article class="dev-card">
+    <article class="dev-card" data-genre="シミュレーション">
       <span class="ribbon">開発中</span>
       <img src="assets/tokimeki.jpg" alt="ときめきさとこメモリアル（開発中）">
     </article>
@@ -326,7 +375,7 @@ footer>div{text-align:right}
       <div><span class="eyebrow">THE FIRST GAME — 原点</span><h2>人生初のAIゲーム<span class="count">01</span></h2></div>
       <p>すべての始まりは、この1本だった。</p>
     </div>
-    <article class="game-card game-lime">
+    <article class="game-card game-lime" data-genre="アクション">
       <div class="game-visual">
         <img class="game-screenshot" src="assets/juicy-plum.jpg" alt="スライムの冒険のゲーム画面" loading="lazy">
         <div class="game-title">
@@ -351,7 +400,7 @@ footer>div{text-align:right}
     </div>
     <div class="grid">
 
-      <article class="card">
+      <article class="card" data-genre="その他">
         <img src="assets/last-ward.jpg" alt="LAST WARD" loading="lazy">
         <div class="body">
           <h3>LAST WARD — 午前二時の病棟</h3>
@@ -360,7 +409,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="その他">
         <img src="assets/tonakul.jpg" alt="隣、来る？" loading="lazy">
         <div class="body">
           <h3>隣、来る？</h3>
@@ -370,7 +419,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="その他">
         <img src="assets/existing-silver.jpg" alt="余命100歩" loading="lazy">
         <div class="body">
           <h3>余命100歩 — 呪われた村</h3>
@@ -380,7 +429,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="レース">
         <img src="assets/breakable-chocolate.jpg" alt="ペンペンレース" loading="lazy">
         <div class="body">
           <h3>ペンペンレース — BUILD 1.9.4 WEATHER BOSS</h3>
@@ -390,7 +439,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="パズル">
         <img src="assets/elaborate-green.jpg" alt="ぴたっと便 3D" loading="lazy">
         <div class="body">
           <h3>ぴたっと便 3D - 無限収納パズル</h3>
@@ -400,7 +449,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="パズル">
         <img src="assets/medical-ivory.jpg" alt="ぱぱずぱずるさばいばーず" loading="lazy">
         <div class="body">
           <h3>ぱぱずぱずるさばいばーず｜タピオカ＆スイーツ v5</h3>
@@ -410,7 +459,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="シューティング">
         <img src="assets/simple-aquamarine.jpg" alt="BREAK SURVIVOR" loading="lazy">
         <div class="body">
           <h3>BREAK SURVIVOR</h3>
@@ -420,7 +469,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="シューティング">
         <img src="assets/personal-bronze.jpg" alt="Adaptive Hunter" loading="lazy">
         <div class="body">
           <h3>Adaptive Hunter v0.9 — Three Shot Pulse Gun</h3>
@@ -430,7 +479,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="アクション">
         <img src="assets/enthusiastic-red.jpg" alt="BOMB SURVIVOR" loading="lazy">
         <div class="body">
           <h3>BOMB SURVIVOR：サロン救出ミッション V8</h3>
@@ -440,7 +489,7 @@ footer>div{text-align:right}
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" data-genre="アクション">
         <img src="assets/electoral-teal.jpg" alt="GIFT RUNNER" loading="lazy">
         <div class="body">
           <h3>GIFT RUNNER - Prototype</h3>
@@ -471,6 +520,33 @@ footer>div{text-align:right}
 
 <script>
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(function(){});
+/* genre filter tabs */
+(function(){
+  var NAMED = ['アクション','パズル','シューティング','レース','音ゲー'];
+  var tabs = document.querySelectorAll('.tab[data-filter]');
+  var cards = document.querySelectorAll('[data-genre]');
+  var sections = document.querySelectorAll('main section.section');
+  function matches(genre, filter){
+    if (filter === 'すべて') return true;
+    if (filter === 'その他') return NAMED.indexOf(genre) === -1;
+    return genre === filter;
+  }
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      var f = tab.getAttribute('data-filter');
+      cards.forEach(function(c){ c.hidden = !matches(c.getAttribute('data-genre'), f); });
+      sections.forEach(function(s){
+        var inSection = s.querySelectorAll('[data-genre]');
+        if (!inSection.length) return;
+        var anyVisible = false;
+        inSection.forEach(function(c){ if (!c.hidden) anyVisible = true; });
+        s.hidden = !anyVisible;
+      });
+    });
+  });
+})();
 </script>
 </body>
 </html>
