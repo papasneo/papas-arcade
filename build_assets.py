@@ -57,7 +57,7 @@ def placeholder(slug, title_lines, sub, c1, c2, accent):
 CARDS = [
     ("breakable-chocolate", ["ペンペン", "レース"], "RACING GAME", (16, 8, 48), (90, 20, 90), (255, 92, 168)),
     ("elaborate-green", ["ぴたっと便 3D"], "無限収納パズル", (6, 40, 34), (10, 90, 70), (64, 255, 190)),
-    ("electoral-teal", ["electoral-teal"], "タイトル未確認（要チェック）", (30, 30, 40), (60, 60, 80), (150, 150, 170)),
+    ("electoral-teal", ["GIFT", "RUNNER"], "PROTOTYPE v0.7.5", (40, 28, 6), (110, 78, 18), (255, 209, 102)),
     ("medical-ivory", ["ぱぱずぱずる", "さばいばーず"], "タピオカ＆スイーツ", (52, 20, 44), (120, 50, 90), (255, 170, 220)),
     ("personal-bronze", ["ADAPTIVE", "HUNTER"], "Three Shot Pulse Gun", (28, 20, 10), (90, 60, 20), (255, 190, 80)),
     ("enthusiastic-red", ["BOMB", "SURVIVOR"], "サロン救出ミッション", (52, 8, 8), (120, 24, 16), (255, 110, 80)),
