@@ -63,14 +63,14 @@
    "url": "https://papasneo.github.io/tokimeki-satoko/"
   }
  ],
- "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14.",
+ "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots.",
  "past_games": [
   {
    "description": "ぱぱす渾身のレースゲーム。左右スワイプで移動、右下ボタンでジャンプ。ハイスコアを目指そう！",
    "description_source": "<title> tag from fetched HTML + in-page text",
    "genre": "レース",
    "image": "assets/breakable-chocolate.jpg",
-   "image_source": "generated placeholder card (no og:image / manifest icon on page)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (ペンペンレース / PENPEN RACE, MISSION START); composited onto blurred 800x450 landscape card",
    "slug": "breakable-chocolate",
    "title": "ペンペンレース — BUILD 1.9.4 WEATHER BOSS",
    "url": "https://breakable-chocolate-hkkhtxwm.edgeone.dev/"
@@ -81,7 +81,7 @@
    "genre": "パズル",
    "genre_source": "user label",
    "image": "assets/elaborate-green.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (ぴたっと便, TAP TO START); composited onto blurred 800x450 landscape card",
    "slug": "elaborate-green",
    "title": "ぴたっと便 3D - 無限収納パズル",
    "url": "https://elaborate-green-c1b8okwe.edgeone.dev/"
@@ -91,7 +91,7 @@
    "description_source": "page title + in-page text (browser fetch 2026-12-10)",
    "genre": "ランアクション",
    "image": "assets/electoral-teal.jpg",
-   "image_source": "generated placeholder card (no og:image / manifest icon on page)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (GIFT RUNNER key art, START RUN); composited onto blurred 800x450 landscape card",
    "slug": "electoral-teal",
    "title": "GIFT RUNNER - Prototype",
    "url": "https://electoral-teal-jj0h5ka8.edgeone.dev/"
@@ -101,7 +101,7 @@
    "description_source": "page title + in-page text (browser fetch)",
    "genre": "パズル",
    "image": "assets/medical-ivory.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (ぱぱずぱずるさばいばーず key art); composited onto blurred 800x450 landscape card",
    "slug": "medical-ivory",
    "title": "ぱぱずぱずるさばいばーず｜タピオカ＆スイーツ v5",
    "url": "https://medical-ivory-u0o3ebck.edgeone.dev/"
@@ -111,7 +111,7 @@
    "description_source": "page title + in-page text (browser fetch)",
    "genre": "3Dホラー",
    "image": "assets/personal-bronze.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title/menu screen (ADAPTIVE HUNTER); composited onto blurred 800x450 landscape card",
    "slug": "personal-bronze",
    "title": "Adaptive Hunter v0.9 — Three Shot Pulse Gun",
    "url": "https://personal-bronze-xvpdqyhv.edgeone.dev/"
@@ -121,7 +121,7 @@
    "description_source": "page title + in-page text (browser fetch)",
    "genre": "爆弾解除ミッション",
    "image": "assets/enthusiastic-red.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (爆弾解除サバイバー, MISSION START); composited onto blurred 800x450 landscape card",
    "slug": "enthusiastic-red",
    "title": "BOMB SURVIVOR：サロン救出ミッション V8",
    "url": "https://enthusiastic-red-jvydcyls.edgeone.dev/"
@@ -131,7 +131,7 @@
    "description_source": "page title + in-page text (browser fetch)",
    "genre": "RPG",
    "image": "assets/existing-silver.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen with game map (余命100歩); composited onto blurred 800x450 landscape card",
    "slug": "existing-silver",
    "title": "余命100歩 — 呪われた村",
    "url": "https://existing-silver-vhwaatoy.edgeone.dev/"
@@ -141,7 +141,7 @@
    "description_source": "page title + in-page text (browser fetch; only the loading screen text was rendered)",
    "genre": "",
    "image": "assets/last-ward.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (3D rainy hospital street, LAST WARD) — captured from a local mirror of the live site's own files because the live host dropped subresource requests from the headless browser; composited onto blurred 800x450 landscape card",
    "slug": "last-ward",
    "title": "LAST WARD — 午前二時の病棟",
    "url": "https://last-ward-0200.papas.chatgpt.site/game/"
@@ -162,7 +162,7 @@
    "genre": "シューティング",
    "genre_source": "user label",
    "image": "assets/simple-aquamarine.jpg",
-   "image_source": "generated placeholder card (no image extracted)",
+   "image_source": "real screenshot captured 2026-12-10 (headless Chromium/Playwright): title screen (BREAK SURVIVOR, MISSION START) — mobile viewport capture; composited onto blurred 800x450 landscape card",
    "slug": "simple-aquamarine",
    "title": "BREAK SURVIVOR",
    "url": "https://simple-aquamarine-jlcyovqa.edgeone.dev/"
