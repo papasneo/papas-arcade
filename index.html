@@ -107,6 +107,7 @@ h2{font-size:clamp(27px,3vw,43px); letter-spacing:-.045em; line-height:1.45; mar
 .game-violet .game-title{background:#c4b3f0}
 .game-lime .game-title{background:var(--lime)}
 .game-pink .game-title{background:#ffb3d9}
+.game-blue .game-title{background:#a8d8f0}
 /* ---------- genre filter tabs ---------- */
 .filterbar{max-width:1440px; margin:auto; padding:10px 6% 0}
 .filterbar .mini-label{display:block; margin-bottom:14px}
@@ -224,7 +225,7 @@ footer>div{text-align:right}
   <section class="hero">
     <div class="hero-top">
       <span class="eyebrow">INDEPENDENT GAME STUDIO — PAPAS × AI</span>
-      <span class="edition">COLLECTION 001—016</span>
+      <span class="edition">COLLECTION 001—017</span>
     </div>
 
     <!-- Logo slot: assets/logo.png (ChatGPT-generated) is used when present;
@@ -319,15 +320,32 @@ footer>div{text-align:right}
 
   <section class="section" id="new">
     <div class="section-head">
-      <div><span class="eyebrow">NEW — CLAUDE ARTIFACTS</span><h2>新着ゲーム<span class="count">02</span></h2></div>
-      <p>前のポータルから引っ越してきた、Claude Artifacts の 3D 作品2本。新しめの力作やで。</p>
+      <div><span class="eyebrow">NEW — CLAUDE ARTIFACTS</span><h2>新着ゲーム<span class="count">03</span></h2></div>
+      <p>Claude Artifacts 生まれの新しめの力作たち。最新作はドット絵RPG「せせらぎ戦記」やで。</p>
     </div>
+
+    <article class="game-card game-blue" data-genre="RPG">
+      <div class="game-visual">
+        <img class="game-screenshot" src="assets/seseragi-senki.jpg" alt="せせらぎ戦記のタイトル画面" loading="lazy">
+        <div class="game-title">
+          <span class="game-number">01 / RPG</span>
+          <h3>せせらぎ戦記</h3>
+        </div>
+      </div>
+      <div class="game-info">
+        <span class="mini-label">SESERAGI SENKI — 水の都と魔獣王</span><span class="badge-new">NEW</span>
+        <h4>水の都を守れ。<br>魔獣王が待っている。</h4>
+        <p>ドラクエ風のリアルタイムアクションRPG。3人パーティ（カイ／ミラ／ジン）で城下町・フィールド・ダンジョンを進み、魔獣王ドラゴネスと「影の塔」に挑む。セーブ対応、横向き画面専用やで。</p>
+        <div class="tags"><span>リアルタイムアクションRPG</span><span>3人パーティ</span><span>横向き専用</span><span>セーブ対応</span></div>
+        <a class="button light" href="https://papasneo.github.io/seseragi-senki/">せせらぎ戦記で遊ぶ <span aria-hidden="true">＋</span></a>
+      </div>
+    </article>
 
     <article class="game-card game-red" data-genre="アクション">
       <div class="game-visual">
         <img class="game-screenshot" src="assets/hyakki-rush.jpg" alt="妖怪百鬼ラッシュのゲーム画面" loading="lazy">
         <div class="game-title">
-          <span class="game-number">01 / ACTION</span>
+          <span class="game-number">02 / ACTION</span>
           <h3>妖怪百鬼ラッシュ</h3>
         </div>
       </div>
@@ -345,7 +363,7 @@ footer>div{text-align:right}
       <div class="game-visual">
         <img class="game-screenshot" src="assets/echo-garden.jpg" alt="ECHO GARDENのゲーム画面" loading="lazy">
         <div class="game-title">
-          <span class="game-number">02 / PUZZLE</span>
+          <span class="game-number">03 / PUZZLE</span>
           <h3>ECHO GARDEN</h3>
         </div>
       </div>

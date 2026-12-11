@@ -1,8 +1,8 @@
-const CACHE = 'papas-arcade-v12';
+const CACHE = 'papas-arcade-v13';
 const ASSETS = ['./', './index.html', './games.json', './manifest.json',
   './icon-192.png', './icon-512.png', './assets/logo.png',
   './assets/patapata-satoko.jpg', './assets/satoko-fever.jpg', './assets/tokimeki.jpg', './assets/juicy-plum.jpg',
-  './assets/hyakki-rush.jpg', './assets/echo-garden.jpg',
+  './assets/seseragi-senki.jpg', './assets/hyakki-rush.jpg', './assets/echo-garden.jpg',
   './assets/breakable-chocolate.jpg', './assets/elaborate-green.jpg',
   './assets/electoral-teal.jpg', './assets/medical-ivory.jpg',
   './assets/personal-bronze.jpg', './assets/enthusiastic-red.jpg',

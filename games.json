@@ -1,6 +1,25 @@
 {
- "built": "2026-12-10",
+ "built": "2026-12-11",
  "claude_artifacts": [
+  {
+   "badge": "NEW",
+   "description": "ドラクエ風のリアルタイムアクションRPG。3人パーティ（カイ／ミラ／ジン）で城下町・フィールド・ダンジョンを進み、魔獣王ドラゴネスと「影の塔」に挑む。セーブ対応、横向き画面専用。",
+   "description_source": "game's own title screen + code (subtitle 〜水の都と魔獣王〜, party カイ/ミラ/ジン, 魔獣王ドラゴネス, 影の塔, localStorage save seseragi-save-v1), read 2026-12-11 from the Claude Artifact https://claude.ai/artifact/1338vYETUeYD694nqykhqf",
+   "genre": "RPG",
+   "genre_detail": "リアルタイムアクションRPG",
+   "genres": [
+    "RPG",
+    "リアルタイムアクションRPG",
+    "3人パーティ"
+   ],
+   "image": "assets/seseragi-senki.jpg",
+   "image_source": "real screenshot captured 2026-12-11 (headless Chromium, 1280x720 landscape): title screen, resized to 800x450 card",
+   "platform": "GitHub Pages (exported from Claude Artifact)",
+   "slug": "seseragi-senki",
+   "tagline": "SESERAGI SENKI — 水の都と魔獣王",
+   "title": "せせらぎ戦記",
+   "url": "https://papasneo.github.io/seseragi-senki/"
+  },
   {
    "badge": "NEW",
    "description": "刀を手に、妖怪たちが待つ戦場へ。派手な斬撃で駆け抜ける、和風アクション。",
@@ -53,25 +72,6 @@
    "url": "https://papasneo.github.io/patapata-satoko/"
   }
  ],
- "satoko_fever": [
-  {
-   "description": "ペンライトでさとこを推すリズムゲーム（音ゲー）。複数のAIを使って作った Papas の渾身作。収録曲はすべてオリジナル曲で、作詞・作曲はぱぱす×AI。",
-   "description_source": "live site manifest.webmanifest (name 'Satoko Fever', description 'ペンライトでさとこを推すリズムゲーム') + user statement (multiple AIs, all-original songs, lyrics & composition by Papas × AI)",
-   "genre": "音ゲー",
-   "genres": [
-    "音ゲー",
-    "全曲オリジナル",
-    "作詞・作曲：ぱぱす×AI"
-   ],
-   "image": "assets/satoko-fever.jpg",
-   "image_source": "the game's own title key visual (art/logo_title.webp, 900x450) downloaded from the live site, flattened on its #05000f background and composited to 800x450 card format",
-   "slug": "satoko-fever",
-   "tagline": "SATOKO FEVER — NEON LIVE",
-   "title": "さとこフィーバー",
-   "title_en": "Satoko Fever",
-   "url": "https://papasneo.github.io/satoko-neon-live/"
-  }
- ],
  "first_game": [
   {
    "description": "Papasが人生で初めてAIと作ったゲーム（制作期間 約2か月、調整を重ねた力作）。攻撃は自動、移動はスマホ：画面ドラッグ／PC：WASD・矢印キー。ボスを倒してUPポイントをゲットし、キャラ・武器・パッシブをアンロック。2人バトルモード搭載。",
@@ -106,7 +106,7 @@
    "url": "https://papasneo.github.io/tokimeki-satoko/"
   }
  ],
- "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback. 2026-12-10 update 4: added 'first_game' section — スライムの冒険 (juicy-plum), the user's first-ever AI-made game (~2 months of work), given its own honors section 'THE FIRST GAME — 原点' between 開発中 and 過去のゲーム達, with a real title-screen screenshot. Total entries: 15. 2026-12-10 update 5: added 'satoko_fever' section — さとこフィーバー (Satoko Fever / satoko-neon-live), a major rhythm game the user flagged as wrongly omitted; total entries: 16. Hero TOP5 strip changed: スライムの冒険 and LAST WARD out, 隣、来る？ (04) and さとこフィーバー (05) in. Genre filter tabs added: every game has a primary 'genre' (previous descriptive genre kept as 'genre_detail'); LAST WARD / 隣、来る？ / 余命100歩 are genre_status 'unconfirmed' (その他), Adaptive Hunter and BOMB SURVIVOR are 'provisional' — all pending user correction. 2026-12-10 update 6 (genre finalization, no user reply needed — resolved from each game's own page): LAST WARD = ホラー (own page: '3Dサバイバルホラー' / 'A SURVIVAL HORROR EXPERIENCE'), 余命100歩 = RPG (own page: 'CURSED LIFE ROLE-PLAYING GAME'), Adaptive Hunter = ホラー (unkillable stalker + flashlight, 3Dホラー tag kept), BOMB SURVIVOR = アクション (own page: 'BOMB DEFUSAL'), 隣、来る？ stays その他 with 読み合い tag (no genre label on its own page). Filter tabs extended with RPG and ホラー; SW v11. 2026-12-10 update 7 (user genre corrections): BOMB SURVIVOR genre changed アクション → パズル (user: パズル謎解き; genre_detail パズル／謎解き／爆弾解除), superseding update 6. 隣、来る？ stays その他, genre_detail now 電車内パロディ (user: その他の電車内パロディゲーム). Both are now user-confirmed; earlier 'provisional'/'unconfirmed' status for these two is cleared.",
+ "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback. 2026-12-10 update 4: added 'first_game' section — スライムの冒険 (juicy-plum), the user's first-ever AI-made game (~2 months of work), given its own honors section 'THE FIRST GAME — 原点' between 開発中 and 過去のゲーム達, with a real title-screen screenshot. Total entries: 15. 2026-12-10 update 5: added 'satoko_fever' section — さとこフィーバー (Satoko Fever / satoko-neon-live), a major rhythm game the user flagged as wrongly omitted; total entries: 16. Hero TOP5 strip changed: スライムの冒険 and LAST WARD out, 隣、来る？ (04) and さとこフィーバー (05) in. Genre filter tabs added: every game has a primary 'genre' (previous descriptive genre kept as 'genre_detail'); LAST WARD / 隣、来る？ / 余命100歩 are genre_status 'unconfirmed' (その他), Adaptive Hunter and BOMB SURVIVOR are 'provisional' — all pending user correction. 2026-12-10 update 6 (genre finalization, no user reply needed — resolved from each game's own page): LAST WARD = ホラー (own page: '3Dサバイバルホラー' / 'A SURVIVAL HORROR EXPERIENCE'), 余命100歩 = RPG (own page: 'CURSED LIFE ROLE-PLAYING GAME'), Adaptive Hunter = ホラー (unkillable stalker + flashlight, 3Dホラー tag kept), BOMB SURVIVOR = アクション (own page: 'BOMB DEFUSAL'), 隣、来る？ stays その他 with 読み合い tag (no genre label on its own page). Filter tabs extended with RPG and ホラー; SW v11. 2026-12-10 update 7 (user genre corrections): BOMB SURVIVOR genre changed アクション → パズル (user: パズル謎解き; genre_detail パズル／謎解き／爆弾解除), superseding update 6. 隣、来る？ stays その他, genre_detail now 電車内パロディ (user: その他の電車内パロディゲーム). Both are now user-confirmed; earlier 'provisional'/'unconfirmed' status for these two is cleared. 2026-12-11 update: added せせらぎ戦記 〜水の都と魔獣王〜 (real-time action RPG, Phaser single-file HTML exported from Claude Artifact 1338vYETUeYD694nqykhqf, self-hosted at papasneo.github.io/seseragi-senki) at the top of NEW — Claude Artifacts with a real title-screen screenshot. Total entries: 17.",
  "past_games": [
   {
    "description": "SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。足音から逃れて夜明けを目指す3Dサバイバルホラー。",
@@ -222,6 +222,25 @@
    "slug": "electoral-teal",
    "title": "GIFT RUNNER - Prototype",
    "url": "https://electoral-teal-jj0h5ka8.edgeone.dev/"
+  }
+ ],
+ "satoko_fever": [
+  {
+   "description": "ペンライトでさとこを推すリズムゲーム（音ゲー）。複数のAIを使って作った Papas の渾身作。収録曲はすべてオリジナル曲で、作詞・作曲はぱぱす×AI。",
+   "description_source": "live site manifest.webmanifest (name 'Satoko Fever', description 'ペンライトでさとこを推すリズムゲーム') + user statement (multiple AIs, all-original songs, lyrics & composition by Papas × AI)",
+   "genre": "音ゲー",
+   "genres": [
+    "音ゲー",
+    "全曲オリジナル",
+    "作詞・作曲：ぱぱす×AI"
+   ],
+   "image": "assets/satoko-fever.jpg",
+   "image_source": "the game's own title key visual (art/logo_title.webp, 900x450) downloaded from the live site, flattened on its #05000f background and composited to 800x450 card format",
+   "slug": "satoko-fever",
+   "tagline": "SATOKO FEVER — NEON LIVE",
+   "title": "さとこフィーバー",
+   "title_en": "Satoko Fever",
+   "url": "https://papasneo.github.io/satoko-neon-live/"
   }
  ],
  "site": "Papas Arcade"
