@@ -22,6 +22,44 @@
   },
   {
    "badge": "NEW",
+   "description": "子ども向け電車運転ゲーム。画面を長押しするとブレーキ、「ピタ」のマークにぴったり止める。線路のどうぶつにはファーン！ ガチャ・ずかん・チャレンジ付き。",
+   "description_source": "game's own title/help screens (でんしゃ うんてんし, がめんを ながおしすると ブレーキ, ガチャ/ずかん/チャレンジ), read 2026-12-11 from https://papasneo.github.io/pita-densha/",
+   "genre": "その他",
+   "genre_detail": "子ども向け電車運転ゲーム",
+   "genres": [
+    "子ども向け",
+    "電車",
+    "運転ゲーム"
+   ],
+   "image": "assets/pita-densha.jpg",
+   "image_source": "real screenshot captured 2026-12-11 (headless Chromium, 390x844 portrait title screen, composited onto blurred 800x450 landscape card)",
+   "platform": "GitHub Pages",
+   "slug": "pita-densha",
+   "tagline": "PITA DENSHA — でんしゃ うんてんし",
+   "title": "ピタッととまれ！でんしゃ",
+   "url": "https://papasneo.github.io/pita-densha/"
+  },
+  {
+   "badge": "NEW",
+   "description": "子ども向け電車アクション。車両を取って合体し、パワーを上げてステージ最後のボス壁をぶち抜く。ガチャ・強化・編成図鑑付き。",
+   "description_source": "game's own title/help screens (取って、合体して、ぶち抜け！, 車両を取って合体→パワーを上げてステージ最後のボス壁をぶち抜け！), read 2026-12-11 from https://papasneo.github.io/gacchan-express/",
+   "genre": "アクション",
+   "genre_detail": "子ども向け電車合体アクション",
+   "genres": [
+    "子ども向け",
+    "電車",
+    "合体アクション"
+   ],
+   "image": "assets/gacchan-express.jpg",
+   "image_source": "real screenshot captured 2026-12-11 (headless Chromium, 390x844 portrait title screen, composited onto blurred 800x450 landscape card)",
+   "platform": "GitHub Pages",
+   "slug": "gacchan-express",
+   "tagline": "GACCHAN EXPRESS — 取って、合体して、ぶち抜け！",
+   "title": "ガッチャン爆速特急",
+   "url": "https://papasneo.github.io/gacchan-express/"
+  },
+  {
+   "badge": "NEW",
    "description": "刀を手に、妖怪たちが待つ戦場へ。派手な斬撃で駆け抜ける、和風アクション。",
    "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
    "genre": "アクション",
@@ -106,7 +144,7 @@
    "url": "https://papasneo.github.io/tokimeki-satoko/"
   }
  ],
- "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback. 2026-12-10 update 4: added 'first_game' section — スライムの冒険 (juicy-plum), the user's first-ever AI-made game (~2 months of work), given its own honors section 'THE FIRST GAME — 原点' between 開発中 and 過去のゲーム達, with a real title-screen screenshot. Total entries: 15. 2026-12-10 update 5: added 'satoko_fever' section — さとこフィーバー (Satoko Fever / satoko-neon-live), a major rhythm game the user flagged as wrongly omitted; total entries: 16. Hero TOP5 strip changed: スライムの冒険 and LAST WARD out, 隣、来る？ (04) and さとこフィーバー (05) in. Genre filter tabs added: every game has a primary 'genre' (previous descriptive genre kept as 'genre_detail'); LAST WARD / 隣、来る？ / 余命100歩 are genre_status 'unconfirmed' (その他), Adaptive Hunter and BOMB SURVIVOR are 'provisional' — all pending user correction. 2026-12-10 update 6 (genre finalization, no user reply needed — resolved from each game's own page): LAST WARD = ホラー (own page: '3Dサバイバルホラー' / 'A SURVIVAL HORROR EXPERIENCE'), 余命100歩 = RPG (own page: 'CURSED LIFE ROLE-PLAYING GAME'), Adaptive Hunter = ホラー (unkillable stalker + flashlight, 3Dホラー tag kept), BOMB SURVIVOR = アクション (own page: 'BOMB DEFUSAL'), 隣、来る？ stays その他 with 読み合い tag (no genre label on its own page). Filter tabs extended with RPG and ホラー; SW v11. 2026-12-10 update 7 (user genre corrections): BOMB SURVIVOR genre changed アクション → パズル (user: パズル謎解き; genre_detail パズル／謎解き／爆弾解除), superseding update 6. 隣、来る？ stays その他, genre_detail now 電車内パロディ (user: その他の電車内パロディゲーム). Both are now user-confirmed; earlier 'provisional'/'unconfirmed' status for these two is cleared. 2026-12-11 update: added せせらぎ戦記 〜水の都と魔獣王〜 (real-time action RPG, Phaser single-file HTML exported from Claude Artifact 1338vYETUeYD694nqykhqf, self-hosted at papasneo.github.io/seseragi-senki) at the top of NEW — Claude Artifacts with a real title-screen screenshot. Total entries: 17.",
+ "notes": "Titles/descriptions taken from each game's actual page (<title> tag and in-page text fetched 2026-12-10). No invented titles. electoral-teal (GIFT RUNNER) was verified via browser fetch on 2026-12-10 after an initial HTTP 403 from plain curl. 2026-12-10 update: added 2 Claude Artifact games from the user's previous portal (kerosene.pepper.jp/papas-arcade/) and swapped tonakul card to its real screenshot from the same page; tonakul was already listed, no duplicate added. Total entries: 14. 2026-12-10 update 2: replaced all 9 remaining generated placeholder cards in past_games with real screenshots of each game (tonakul already had a real screenshot). All 10 past-games cards are now real screenshots. 2026-12-10 update 3: past_games reordered per user request — LAST WARD, 隣、来る？, 余命100歩 moved to the top of Past Games (remaining 7 keep prior relative order, matching index.html). Tokimeki in-development card stripped to image + 開発中 label only (title/description kept in this data file only). Site redesigned in the previous portal's (kerosene.pepper.jp) design language; hero has an assets/logo.png slot with text-logo fallback. 2026-12-10 update 4: added 'first_game' section — スライムの冒険 (juicy-plum), the user's first-ever AI-made game (~2 months of work), given its own honors section 'THE FIRST GAME — 原点' between 開発中 and 過去のゲーム達, with a real title-screen screenshot. Total entries: 15. 2026-12-10 update 5: added 'satoko_fever' section — さとこフィーバー (Satoko Fever / satoko-neon-live), a major rhythm game the user flagged as wrongly omitted; total entries: 16. Hero TOP5 strip changed: スライムの冒険 and LAST WARD out, 隣、来る？ (04) and さとこフィーバー (05) in. Genre filter tabs added: every game has a primary 'genre' (previous descriptive genre kept as 'genre_detail'); LAST WARD / 隣、来る？ / 余命100歩 are genre_status 'unconfirmed' (その他), Adaptive Hunter and BOMB SURVIVOR are 'provisional' — all pending user correction. 2026-12-10 update 6 (genre finalization, no user reply needed — resolved from each game's own page): LAST WARD = ホラー (own page: '3Dサバイバルホラー' / 'A SURVIVAL HORROR EXPERIENCE'), 余命100歩 = RPG (own page: 'CURSED LIFE ROLE-PLAYING GAME'), Adaptive Hunter = ホラー (unkillable stalker + flashlight, 3Dホラー tag kept), BOMB SURVIVOR = アクション (own page: 'BOMB DEFUSAL'), 隣、来る？ stays その他 with 読み合い tag (no genre label on its own page). Filter tabs extended with RPG and ホラー; SW v11. 2026-12-10 update 7 (user genre corrections): BOMB SURVIVOR genre changed アクション → パズル (user: パズル謎解き; genre_detail パズル／謎解き／爆弾解除), superseding update 6. 隣、来る？ stays その他, genre_detail now 電車内パロディ (user: その他の電車内パロディゲーム). Both are now user-confirmed; earlier 'provisional'/'unconfirmed' status for these two is cleared. 2026-12-11 update: added せせらぎ戦記 〜水の都と魔獣王〜 (real-time action RPG, Phaser single-file HTML exported from Claude Artifact 1338vYETUeYD694nqykhqf, self-hosted at papasneo.github.io/seseragi-senki) at the top of NEW — Claude Artifacts with a real title-screen screenshot. Total entries: 17. 2026-12-11 update 2: added 2 kids train games by Claude, already published on GitHub Pages — ピタッととまれ！でんしゃ (papasneo.github.io/pita-densha) and ガッチャン爆速特急 (papasneo.github.io/gacchan-express) — to NEW section with real title-screen screenshots. Total entries: 19.",
  "past_games": [
   {
    "description": "SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。足音から逃れて夜明けを目指す3Dサバイバルホラー。",
