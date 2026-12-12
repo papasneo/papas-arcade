@@ -247,7 +247,7 @@ h1 i{
 }
 .thumbnail:hover,.thumbnail:focus-visible{border-color:rgba(34,232,255,.6); box-shadow:0 0 26px -6px rgba(34,232,255,.7)}
 .thumbnail:active{transform:scale(.97)}
-.thumbnail img{width:100%; aspect-ratio:16/10; object-fit:cover}
+.thumbnail img,.thumbnail video{width:100%; aspect-ratio:16/10; object-fit:cover; display:block; background:#05040f}
 .thumbnail>span{display:flex; align-items:center; gap:10px; padding:12px 14px 14px; font-size:14px; font-weight:800; min-width:0; overflow-wrap:anywhere}
 .thumbnail b{
   flex:0 0 auto; font-family:var(--mono); font-size:11px; padding:3px 7px; border-radius:7px; color:#fff;
@@ -549,7 +549,7 @@ footer p a{color:var(--cyan)}
 
       <div class="top5-label" aria-hidden="true"><span><b>TOP 5</b> — PICK UP</span><span>SWIPE →</span></div>
       <div class="game-thumbnails" aria-label="ゲーム画面">
-        <a class="thumbnail" href="#featured"><img src="assets/patapata-satoko.jpg" alt="ぱたぱたさとこのゲーム画面"><span><b>01</b>ぱたぱたさとこ</span></a>
+        <a class="thumbnail" href="#featured"><video class="thumb-video" src="assets/patapata-satoko.mp4" poster="assets/patapata-satoko.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ぱたぱたさとこのゲームプレイ動画"></video><span><b>01</b>ぱたぱたさとこ</span></a>
         <a class="thumbnail" href="#new"><img src="assets/hyakki-rush.jpg" alt="妖怪百鬼ラッシュのゲーム画面"><span><b>02</b>妖怪百鬼ラッシュ</span></a>
         <a class="thumbnail" href="#new"><img src="assets/echo-garden.jpg" alt="ECHO GARDENのゲーム画面"><span><b>03</b>ECHO GARDEN</span></a>
         <a class="thumbnail" href="#past"><img src="assets/tonakul.jpg" alt="隣、来る？のゲーム画面"><span><b>04</b>隣、来る？</span></a>
@@ -580,7 +580,7 @@ footer p a{color:var(--cyan)}
     </div>
     <article class="game-card game-violet" data-genre="アクション">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/patapata-satoko.jpg" alt="ぱたぱたさとこのゲーム画面">
+        <video class="game-screenshot thumb-video" src="assets/patapata-satoko.mp4" poster="assets/patapata-satoko.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ぱたぱたさとこのゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">01 / FLIGHT ACTION</span>
           <h3>ぱたぱたさとこ</h3>
@@ -941,6 +941,26 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
       tick = false;
     });
   }, {passive:true});
+})();
+
+/* thumbnail loop videos: play only on screen; still poster for reduced-motion / save-data */
+(function(){
+  var vids = document.querySelectorAll('video.thumb-video');
+  if (!vids.length) return;
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches ||
+              (navigator.connection && navigator.connection.saveData);
+  if (still){
+    vids.forEach(function(v){ v.removeAttribute('autoplay'); v.removeAttribute('src'); v.preload = 'none'; v.load(); });
+    return;
+  }
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting){ var p = e.target.play(); if (p && p.catch) p.catch(function(){}); }
+      else e.target.pause();
+    });
+  }, {threshold:0.25});
+  vids.forEach(function(v){ io.observe(v); });
 })();
 </script>
 </body>
