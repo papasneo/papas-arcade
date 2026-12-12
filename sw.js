@@ -1,4 +1,4 @@
-const CACHE = 'papas-arcade-v16';
+const CACHE = 'papas-arcade-v17';
 const ASSETS = ['./', './index.html', './games.json', './manifest.json',
   './icon-192.png', './icon-512.png', './assets/logo.png', './assets/og.jpg',
   './assets/patapata-satoko.jpg', './assets/satoko-fever.jpg', './assets/tokimeki.jpg', './assets/juicy-plum.jpg',
@@ -17,5 +17,14 @@ self.addEventListener('activate', e => {
     Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
-  e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request)));
+  // stale-while-revalidate: serve cache instantly, refresh in background
+  e.respondWith(caches.open(CACHE).then(cache =>
+    cache.match(e.request).then(hit => {
+      const net = fetch(e.request).then(res => {
+        if (res && res.ok) cache.put(e.request, res.clone());
+        return res;
+      }).catch(() => hit);
+      return hit || net;
+    })
+  ));
 });
