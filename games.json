@@ -60,8 +60,8 @@
   },
   {
    "badge": "NEW",
-   "description": "刀を手に、妖怪たちが待つ戦場へ。派手な斬撃で駆け抜ける、和風アクション。",
-   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
+   "description": "月夜の広場で鬼の群れを薙ぎ払う3D和風無双アクション。炎・雷・氷・風・影の属性と刀を選び、約5分後に現れる鬼神・轟天丸の討伐を目指す。",
+   "description_source": "game HTML source and live play verification 2026-12-12",
    "genre": "アクション",
    "genre_detail": "無双アクション",
    "genres": [
@@ -71,16 +71,16 @@
    ],
    "image": "assets/hyakki-rush.jpg",
    "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/hyakki-rush.jpg (portrait 1044x1536, composited onto blurred 800x450 landscape)",
-   "platform": "Claude Artifact",
+   "platform": "GitHub Pages",
    "slug": "hyakki-rush",
-   "tagline": "UNLEASH YOUR POWER",
-   "title": "妖怪百鬼ラッシュ",
-   "url": "https://claude.ai/artifact/JavzTH5TiDeoGGLpdE5ueg"
+   "tagline": "YOUTOU KAKUSEI — HYAKKI RUSH",
+   "title": "妖刀覚醒 — 百鬼ラッシュ",
+   "url": "https://papasneo.github.io/hyakki-rush/"
   },
   {
    "badge": "NEW",
-   "description": "行動を記録し、分身と力を合わせる。庭園に隠された仕掛けを、ひらめきで解き明かそう。",
-   "description_source": "user's previous portal https://kerosene.pepper.jp/papas-arcade/",
+   "description": "過去の自分と、いっしょに解く。最大20秒の動きを記録して光の分身を作り、空中庭園の仕掛けを解く3Dタイムループパズル。全26庭＋難問3つ。",
+   "description_source": "game HTML source and live play verification 2026-12-12",
    "genre": "パズル",
    "genre_detail": "分身パズル",
    "genres": [
@@ -90,11 +90,11 @@
    ],
    "image": "assets/echo-garden.jpg",
    "image_source": "real screenshot downloaded from https://kerosene.pepper.jp/papas-arcade/echo-garden.jpg (portrait 1036x1536, composited onto blurred 800x450 landscape)",
-   "platform": "Claude Artifact",
+   "platform": "GitHub Pages",
    "slug": "echo-garden",
-   "tagline": "THINK BEYOND THE MOMENT",
-   "title": "ECHO GARDEN",
-   "url": "https://claude.ai/artifact/5ZmyGtyPQJ2GAMfatJJcok"
+   "tagline": "ECHO GARDEN — TOKI NO TEIEN",
+   "title": "ECHO GARDEN — 時の庭園",
+   "url": "https://papasneo.github.io/echo-garden/"
   }
  ],
  "featured": [
