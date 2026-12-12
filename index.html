@@ -378,7 +378,7 @@ h2{
   font-family:var(--mono); font-size:10.5px; font-weight:700; letter-spacing:.1em; padding:4px 8px; border-radius:7px;
   color:#fff; background:rgba(7,6,26,.6); border:1px solid rgba(255,255,255,.2);
 }
-.card img{width:100%; aspect-ratio:16/10; object-fit:cover; background:#000}
+.card img,.card video{width:100%; aspect-ratio:16/10; object-fit:cover; background:#000}
 .card .body{display:flex; flex-direction:column; gap:10px; flex:1; padding:16px 18px 18px; min-width:0; background:var(--glass)}
 .card h3{margin:0; font-size:19px; line-height:1.4; font-weight:900; letter-spacing:-.01em}
 .card p{color:var(--muted); font-size:13.5px; line-height:1.85}
@@ -552,8 +552,8 @@ footer p a{color:var(--cyan)}
         <a class="thumbnail" href="#featured"><video class="thumb-video" src="assets/patapata-satoko.mp4" poster="assets/patapata-satoko.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ぱたぱたさとこのゲームプレイ動画"></video><span><b>01</b>ぱたぱたさとこ</span></a>
         <a class="thumbnail" href="#new"><img src="assets/hyakki-rush.jpg" alt="妖怪百鬼ラッシュのゲーム画面"><span><b>02</b>妖怪百鬼ラッシュ</span></a>
         <a class="thumbnail" href="#new"><img src="assets/echo-garden.jpg" alt="ECHO GARDENのゲーム画面"><span><b>03</b>ECHO GARDEN</span></a>
-        <a class="thumbnail" href="#past"><img src="assets/tonakul.jpg" alt="隣、来る？のゲーム画面"><span><b>04</b>隣、来る？</span></a>
-        <a class="thumbnail" href="#fever"><img src="assets/satoko-fever.jpg" alt="さとこフィーバーのタイトル画面"><span><b>05</b>さとこフィーバー</span></a>
+        <a class="thumbnail" href="#past"><video class="thumb-video" src="assets/tonakul.mp4" poster="assets/tonakul.jpg" autoplay muted loop playsinline preload="metadata" aria-label="隣、来る？のゲームプレイ動画"></video><span><b>04</b>隣、来る？</span></a>
+        <a class="thumbnail" href="#fever"><video class="thumb-video" src="assets/satoko-fever.mp4" poster="assets/satoko-fever.jpg" autoplay muted loop playsinline preload="metadata" aria-label="さとこフィーバーのゲームプレイ動画"></video><span><b>05</b>さとこフィーバー</span></a>
       </div>
     </div>
   </section>
@@ -603,7 +603,7 @@ footer p a{color:var(--cyan)}
     </div>
     <article class="game-card game-pink" data-genre="音ゲー">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/satoko-fever.jpg" alt="さとこフィーバー（Satoko Fever）のタイトルロゴ">
+        <video class="game-screenshot thumb-video" src="assets/satoko-fever.mp4" poster="assets/satoko-fever.jpg" autoplay muted loop playsinline preload="metadata" aria-label="さとこフィーバーのゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">02 / RHYTHM GAME</span>
           <h3>さとこフィーバー</h3>
@@ -627,7 +627,7 @@ footer p a{color:var(--cyan)}
 
     <article class="game-card game-blue" data-genre="RPG">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/seseragi-senki.jpg" alt="せせらぎ戦記のタイトル画面" loading="lazy">
+        <video class="game-screenshot thumb-video" src="assets/seseragi-senki.mp4" poster="assets/seseragi-senki.jpg" autoplay muted loop playsinline preload="metadata" aria-label="せせらぎ戦記のゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">01 / RPG</span>
           <h3>せせらぎ戦記</h3>
@@ -644,7 +644,7 @@ footer p a{color:var(--cyan)}
 
     <article class="game-card game-yellow" data-genre="その他">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/pita-densha.jpg" alt="ピタッととまれ！でんしゃのタイトル画面" loading="lazy">
+        <video class="game-screenshot thumb-video" src="assets/pita-densha.mp4" poster="assets/pita-densha.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ピタッととまれ！でんしゃのゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">02 / KIDS TRAIN</span>
           <h3>ピタッととまれ！でんしゃ</h3>
@@ -661,7 +661,7 @@ footer p a{color:var(--cyan)}
 
     <article class="game-card game-orange" data-genre="アクション">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/gacchan-express.jpg" alt="ガッチャン爆速特急のタイトル画面" loading="lazy">
+        <video class="game-screenshot thumb-video" src="assets/gacchan-express.mp4" poster="assets/gacchan-express.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ガッチャン爆速特急のゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">03 / ACTION</span>
           <h3>ガッチャン爆速特急</h3>
@@ -732,7 +732,7 @@ footer p a{color:var(--cyan)}
     </div>
     <article class="game-card game-lime" data-genre="アクション">
       <div class="game-visual">
-        <img class="game-screenshot" src="assets/juicy-plum.jpg" alt="スライムの冒険のゲーム画面" loading="lazy">
+        <video class="game-screenshot thumb-video" src="assets/juicy-plum.mp4" poster="assets/juicy-plum.jpg" autoplay muted loop playsinline preload="metadata" aria-label="スライムの冒険のゲームプレイ動画"></video>
         <div class="game-title">
           <span class="game-number">00 / THE FIRST GAME</span>
           <h3>スライムの冒険</h3>
@@ -756,7 +756,7 @@ footer p a{color:var(--cyan)}
     <div class="grid">
 
       <article class="card" data-genre="ホラー">
-        <img src="assets/last-ward.jpg" alt="LAST WARD" loading="lazy">
+        <video class="thumb-video" src="assets/last-ward.mp4" poster="assets/last-ward.jpg" autoplay muted loop playsinline preload="metadata" aria-label="LAST WARDのゲームプレイ動画"></video>
         <div class="body">
           <h3>LAST WARD — 午前二時の病棟</h3>
           <p>SHIRAMINE HOSPITAL — 午前二時の病棟が舞台のゲーム。</p>
@@ -766,7 +766,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="その他">
-        <img src="assets/tonakul.jpg" alt="隣、来る？" loading="lazy">
+        <video class="thumb-video" src="assets/tonakul.mp4" poster="assets/tonakul.jpg" autoplay muted loop playsinline preload="metadata" aria-label="隣、来る？のゲームプレイ動画"></video>
         <div class="body">
           <h3>隣、来る？</h3>
           <p>電車で隣の席が空いている。乗ってきたあの人は、ここに座る？ 通勤電車から新幹線まで。デュフったら負け。</p>
@@ -776,7 +776,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="RPG">
-        <img src="assets/existing-silver.jpg" alt="余命100歩" loading="lazy">
+        <video class="thumb-video" src="assets/existing-silver.mp4" poster="assets/existing-silver.jpg" autoplay muted loop playsinline preload="metadata" aria-label="余命100歩のゲームプレイ動画"></video>
         <div class="body">
           <h3>余命100歩 — 呪われた村</h3>
           <p>限られた100歩で強くなり、北の魔王を倒すRPG。強くなれる。だが、寿命だけは増えない。</p>
@@ -786,7 +786,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="レース">
-        <img src="assets/breakable-chocolate.jpg" alt="ペンペンレース" loading="lazy">
+        <video class="thumb-video" src="assets/breakable-chocolate.mp4" poster="assets/breakable-chocolate.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ペンペンレースのゲームプレイ動画"></video>
         <div class="body">
           <h3>ペンペンレース — BUILD 1.9.4 WEATHER BOSS</h3>
           <p>ぱぱす渾身のレースゲーム。左右スワイプで移動、右下ボタンでジャンプ。ハイスコアを目指そう！</p>
@@ -796,7 +796,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="パズル">
-        <img src="assets/elaborate-green.jpg" alt="ぴたっと便 3D" loading="lazy">
+        <video class="thumb-video" src="assets/elaborate-green.mp4" poster="assets/elaborate-green.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ぴたっと便 3Dのゲームプレイ動画"></video>
         <div class="body">
           <h3>ぴたっと便 3D - 無限収納パズル</h3>
           <p>下の荷物をつかんで5×5の箱へドラッグ。箱を全部埋めると発送され、アップグレード3択で配送が進化していく収納パズル。</p>
@@ -806,7 +806,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="パズル">
-        <img src="assets/medical-ivory.jpg" alt="ぱぱずぱずるさばいばーず" loading="lazy">
+        <video class="thumb-video" src="assets/medical-ivory.mp4" poster="assets/medical-ivory.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ぱぱずぱずるさばいばーずのゲームプレイ動画"></video>
         <div class="body">
           <h3>ぱぱずぱずるさばいばーず｜タピオカ＆スイーツ v5</h3>
           <p>長押しスライドでスイーツを落として進化させ、最後の「デコレーションケーキ」完成を目指すパズル。</p>
@@ -816,7 +816,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="シューティング">
-        <img src="assets/simple-aquamarine.jpg" alt="BREAK SURVIVOR" loading="lazy">
+        <video class="thumb-video" src="assets/simple-aquamarine.mp4" poster="assets/simple-aquamarine.jpg" autoplay muted loop playsinline preload="metadata" aria-label="BREAK SURVIVORのゲームプレイ動画"></video>
         <div class="body">
           <h3>BREAK SURVIVOR</h3>
           <p>DEFEND · EVOLVE · SURVIVE。ボス撃破でCP獲得。PHASE 1・STAGE 5突破を目指せ。</p>
@@ -826,7 +826,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="ホラー">
-        <img src="assets/personal-bronze.jpg" alt="Adaptive Hunter" loading="lazy">
+        <video class="thumb-video" src="assets/personal-bronze.mp4" poster="assets/personal-bronze.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Adaptive Hunterのゲームプレイ動画"></video>
         <div class="body">
           <h3>Adaptive Hunter v0.9 — Three Shot Pulse Gun</h3>
           <p>プレイヤーの癖を覚える追跡者を相手にする3Dゲーム。通路を塞ぐ追跡者は、3発限定のパルス銃で一時的に無力化できる。</p>
@@ -836,7 +836,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="パズル">
-        <img src="assets/enthusiastic-red.jpg" alt="BOMB SURVIVOR" loading="lazy">
+        <video class="thumb-video" src="assets/enthusiastic-red.mp4" poster="assets/enthusiastic-red.jpg" autoplay muted loop playsinline preload="metadata" aria-label="BOMB SURVIVORのゲームプレイ動画"></video>
         <div class="body">
           <h3>BOMB SURVIVOR：サロン救出ミッション V8</h3>
           <p>4つの時限爆弾を解除し、サロン生全員を救え。持ち時間は合計3分、操作ミスは一度でも即爆発。</p>
@@ -846,7 +846,7 @@ footer p a{color:var(--cyan)}
       </article>
 
       <article class="card" data-genre="アクション">
-        <img src="assets/electoral-teal.jpg" alt="GIFT RUNNER" loading="lazy">
+        <video class="thumb-video" src="assets/electoral-teal.mp4" poster="assets/electoral-teal.jpg" autoplay muted loop playsinline preload="metadata" aria-label="GIFT RUNNERのゲームプレイ動画"></video>
         <div class="body">
           <h3>GIFT RUNNER - Prototype</h3>
           <p>画面タップでジャンプ、赤い攻撃はスライドでかわすランアクション。欠片を5つ集めると未獲得ギフトを1つ引ける。ボスを倒したらラストスパート！</p>
