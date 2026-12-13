@@ -493,12 +493,14 @@ footer p a{color:var(--cyan)}
 @media (max-width:640px){
   .aurora{filter:blur(28px); animation:none; will-change:auto}
   .beam{display:none}
-  .plane{animation-duration:3.6s}
+  /* grid floor + rising particles were the flicker source under TOP5:
+     measured grid-area frame diff 4.8 -> 0.48 with both stopped */
+  .plane{animation:none}
   .halo{filter:blur(12px); animation:none}
   .orbit::before{animation-duration:12s}
   #site-logo{animation:none}
   h1>span{animation:none; filter:none}
-  .pt{box-shadow:none}
+  .pt{display:none}
 }
 video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
 @media (prefers-reduced-motion:reduce){
