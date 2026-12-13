@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ECHO GARDEN — 時の庭園 | PAPAS ARCADE</title>
+<meta name="description" content="過去の自分と、いっしょに解く。最大20秒の動きを記録して光の分身を作り、空中庭園の仕掛けを解く3Dタイムループパズル。全26庭＋難問3つ。">
+<meta property="og:title" content="ECHO GARDEN — 時の庭園 | PAPAS ARCADE">
+<meta property="og:description" content="過去の自分と、いっしょに解く。最大20秒の動きを記録して光の分身を作り、空中庭園の仕掛けを解く3Dタイムループパズル。全26庭＋難問3つ。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://arcade.papassuper.website/games/echo-garden.html">
+<meta property="og:image" content="https://arcade.papassuper.website/assets/echo-garden.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07061a">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="../manifest.json">
+<link rel="icon" href="../icon-192.png">
+<style>:root{color-scheme:dark;--bg:#07061a;--bg-deep:#04030f;--text:#f5f3ff;--muted:#aaa7cc;--dim:#7d7aa6;--pink:#ff3fa4;--cyan:#22e8ff;--violet:#9b5cff;--grad:linear-gradient(100deg,#ff3fa4 0%,#c04dff 48%,#22e8ff 100%);--pad:20px;--hdr:58px;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Roboto Mono",monospace}
+*{box-sizing:border-box}
+html{background:var(--bg-deep);overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--text);min-height:100vh;overflow-x:hidden;overflow-x:clip;font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body::before{background:radial-gradient(60% 40% at 15% -5%,rgba(255,63,164,.24),transparent 70%),radial-gradient(55% 45% at 105% 28%,rgba(34,232,255,.16),transparent 70%),radial-gradient(70% 50% at -10% 85%,rgba(155,92,255,.20),transparent 70%),linear-gradient(180deg,#0a0824 0%,#07061a 45%,#05040f 100%)}
+body::after{background-image:radial-gradient(1px 1px at 23px 41px,#fff 50%,transparent 51%),radial-gradient(1px 1px at 141px 12px,rgba(255,255,255,.8) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 87px 163px,#bdf6ff 50%,transparent 51%),radial-gradient(1px 1px at 199px 97px,#ffd0ec 50%,transparent 51%),radial-gradient(1px 1px at 52px 220px,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(1.5px 1.5px at 230px 205px,#fff 50%,transparent 51%);background-size:260px 260px;opacity:.55}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:12px}
+img{display:block;max-width:100%}
+p{margin:0}
+.eyebrow{display:inline-flex;white-space:nowrap;align-items:center;gap:10px;max-width:100%;overflow-wrap:anywhere;font-family:var(--mono);font-size:11px;letter-spacing:.18em;font-weight:700;color:var(--cyan);text-shadow:0 0 12px rgba(34,232,255,.6)}
+.eyebrow::before{content:"";flex:0 0 22px;height:2px;background:var(--grad);box-shadow:0 0 10px var(--pink)}
+.header{position:fixed;top:0;left:0;right:0;z-index:50;height:calc(var(--hdr) + env(safe-area-inset-top));padding:env(safe-area-inset-top) var(--pad) 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.header::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(7,6,26,.62);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid rgba(170,160,255,.12)}
+.header::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:var(--grad);opacity:.55}
+.brand{display:flex;align-items:center;gap:10px;min-width:0;font-weight:900;line-height:1}
+.mark{flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:20px;font-weight:900;font-style:italic;box-shadow:0 0 18px rgba(255,63,164,.55),0 0 26px rgba(34,232,255,.25);transform:rotate(-8deg)}
+.brand>span:last-child{font-size:17px;letter-spacing:.02em;white-space:nowrap}
+.brand-small{display:block;font-family:var(--mono);font-size:9px;letter-spacing:.42em;margin-top:4px;color:var(--cyan)}
+.hdr-back{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:12.5px;font-weight:800;white-space:nowrap;border:1.5px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,var(--grad) border-box;box-shadow:0 0 16px rgba(255,63,164,.35)}
+main{padding-top:calc(var(--hdr) + env(safe-area-inset-top))}
+.hero{position:relative;max-width:860px;margin:0 auto;padding:34px var(--pad) 6px}
+h1{margin:14px 0 0;font-size:clamp(30px,8.6vw,54px);font-weight:900;line-height:1.25;letter-spacing:-.04em;overflow-wrap:anywhere}
+h1 span{background:linear-gradient(100deg,#ff7ac6 0%,#ff3fa4 25%,#c04dff 55%,#22e8ff 85%,#9ff6ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 18px rgba(255,63,164,.45))}
+.lead{margin-top:16px;color:var(--muted);font-size:14.5px;line-height:1.95;overflow-wrap:anywhere}
+.hero-img{margin-top:22px;border-radius:22px;overflow:hidden;border:1.5px solid rgba(170,160,255,.35);box-shadow:0 26px 60px -30px rgba(0,0,0,.95),0 0 40px -18px var(--pink)}
+.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.chips span{font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;color:#e7e3ff;background:rgba(255,255,255,.04);border:1px solid rgba(190,180,255,.28)}
+.play-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;padding:18px 22px;border-radius:18px;font-weight:900;color:#fff;line-height:1.35;background:linear-gradient(110deg,#ff3fa4,#c04dff 50%,#22c8ff);background-size:180% 100%;box-shadow:0 14px 40px -14px rgba(255,63,164,.85),0 0 0 1px rgba(255,255,255,.18) inset}
+.panel .play-cta{color:#fff;text-decoration:none}
+.play-cta small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.22em;font-weight:700;opacity:.85}
+.play-cta strong{display:block;font-size:clamp(18px,5.4vw,24px);letter-spacing:-.02em;overflow-wrap:anywhere}
+.play-cta b{flex:0 0 auto;font-size:26px;font-weight:300}
+.article{max-width:860px;margin:0 auto;padding:22px var(--pad) 8px}
+.panel{border-radius:26px;padding:30px 22px 34px;background:linear-gradient(170deg,rgba(22,16,56,.92),rgba(9,7,28,.9)) padding-box,linear-gradient(150deg,var(--pink),rgba(255,255,255,.07) 40%,rgba(255,255,255,.04) 60%,var(--cyan)) border-box;border:1.5px solid transparent;box-shadow:0 30px 70px -30px rgba(0,0,0,.95),0 0 50px -20px rgba(255,63,164,.6)}
+.panel h2{margin:2em 0 .8em;font-size:clamp(20px,5.6vw,26px);font-weight:900;line-height:1.45;letter-spacing:-.02em;overflow-wrap:anywhere}
+.panel h2:first-child{margin-top:0}
+.panel h2::before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--grad);box-shadow:0 0 10px var(--pink);margin-bottom:12px}
+.panel h3{margin:1.6em 0 .6em;font-size:18px;font-weight:900;overflow-wrap:anywhere}
+.panel p{font-size:15.5px;line-height:2.0;margin:0 0 1.4em;overflow-wrap:anywhere;color:#ece9ff}
+.panel p:last-child{margin-bottom:0}
+.panel ul{margin:0 0 1.4em;padding-left:1.3em}
+.panel li{font-size:15.5px;line-height:1.95;margin-bottom:.5em;overflow-wrap:anywhere;color:#ece9ff}
+.panel a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.panel blockquote{margin:1.6em 0;padding:20px 22px;border-radius:18px;font-weight:900;line-height:1.8;background:linear-gradient(160deg,rgba(255,63,164,.16),rgba(34,232,255,.10));border:1px solid rgba(255,63,164,.45)}
+.enacted{margin-top:2em;padding-top:1.2em;border-top:1px solid rgba(170,160,255,.18);color:var(--muted);font-size:13.5px}
+.form-wait{margin:0 0 1.6em;padding:22px;border-radius:18px;border:1.5px dashed rgba(34,232,255,.5);background:rgba(34,232,255,.05)}
+.form-wait .wait-label{display:inline-block;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:900;letter-spacing:.08em;color:#0a0824;background:linear-gradient(100deg,#22e8ff,#9ff6ff);box-shadow:0 0 16px rgba(34,232,255,.6)}
+.form-wait p{margin-top:14px}
+.field{margin-top:16px}
+.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px;color:var(--muted)}
+.field input,.field textarea{width:100%;padding:13px 15px;border-radius:12px;font:inherit;font-size:15px;color:var(--dim);background:rgba(255,255,255,.04);border:1px solid rgba(170,160,255,.25)}
+.field textarea{min-height:120px;resize:vertical}
+.submit-wait{margin-top:20px;width:100%;padding:16px;border-radius:14px;border:1px solid rgba(170,160,255,.3);background:rgba(255,255,255,.06);color:var(--dim);font:inherit;font-size:16px;font-weight:900;cursor:not-allowed}
+.back{max-width:860px;margin:0 auto;padding:26px var(--pad) 10px;display:grid;gap:12px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;border-radius:18px;font-weight:900;line-height:1.35}
+.btn small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.22em;font-weight:700;opacity:.85}
+.btn strong{display:block;font-size:clamp(18px,5.4vw,24px);letter-spacing:-.02em}
+.btn b{flex:0 0 auto;font-size:26px;font-weight:300}
+.btn-main{color:#fff;background:linear-gradient(110deg,#ff3fa4,#c04dff 50%,#22c8ff);box-shadow:0 14px 40px -14px rgba(255,63,164,.85),0 0 0 1px rgba(255,255,255,.18) inset}
+.btn-sub{color:var(--text);background:rgba(255,255,255,.05);border:1px solid rgba(34,232,255,.45)}
+.btn-sub small,.btn-sub b{color:var(--cyan)}
+footer{max-width:860px;margin:0 auto;padding:34px var(--pad) calc(40px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:16px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:9px}
+.foot-nav a{padding:9px 16px;border-radius:999px;font-size:13px;font-weight:800;color:var(--text);background:rgba(255,255,255,.05);border:1px solid rgba(170,160,255,.28)}
+.foot-nav a:hover{border-color:rgba(34,232,255,.6);color:var(--cyan)}
+.footer-brand{font-size:22px;font-weight:900}
+.footer-brand span{display:block;margin-top:6px;font-family:var(--mono);font-size:10.5px;letter-spacing:.24em;font-weight:400;color:var(--muted)}
+footer p{font-size:12px;color:var(--muted);line-height:1.9}
+@media (max-width:350px){:root{--pad:16px}.brand>span:last-child{font-size:15px}.hdr-back{padding:7px 11px;font-size:11.5px}}
+@media (min-width:760px){:root{--pad:36px;--hdr:68px}.panel{padding:44px 48px 48px}.back{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="../" aria-label="PAPAS ARCADE トップへ"><span class="mark">P</span><span>PAPAS<span class="brand-small">ARCADE</span></span></a>
+  <a class="hdr-back" href="../">← トップへ戻る</a>
+</header>
+<main>
+  <section class="hero">
+    <span class="eyebrow">GAME INTRODUCTION</span>
+    <h1>ECHO GARDEN — 時の庭園</h1>
+    <p class="lead">過去の自分と、いっしょに解く。最大20秒の動きを記録して光の分身を作り、空中庭園の仕掛けを解く3Dタイムループパズル。全26庭＋難問3つ。</p>
+    
+    <div class="hero-img"><img src="../assets/echo-garden.jpg" alt="ECHO GARDEN — 時の庭園 のゲーム画面"></div>
+    <div class="chips"><span>PUZZLE</span><span>分身パズル</span><span>3D</span><span>無料</span></div>
+    <a class="play-cta" href="https://papasneo.github.io/echo-garden/"><span><small>PLAY NOW — 無料</small><strong>ECHO GARDEN — 時の庭園で遊ぶ</strong></span><b aria-hidden="true">＋</b></a>
+  </section>
+  <section class="article">
+    <div class="panel">
+<h2>概要</h2>
+<p>「ECHO GARDEN — 時の庭園」は、過去の自分の分身と協力して謎を解く、空中庭園の3Dタイムループパズルです。空に浮かぶ庭園の島々を舞台に、自分の行動を記録して「光の分身（残響）」を作り、その分身と今の自分の動きを組み合わせて仕掛けを解き、ゴールの光を目指します。タイトル画面の言葉は「過去の自分と、いっしょに解く。」で、今この瞬間だけでなく、その先の動きまで考えて行動することがテーマになっています。全26の庭（ステージ）と、通常の庭をすべてクリアすると開く難問3つが用意され、隠し宝箱も仕込まれています。物語の説明文はなく、各庭の名前と一文の副題（例：第1の庭「はじめての残響」—「記録した動きは、光の分身になって繰り返される」）が世界観を伝える形です。</p>
+<h2>遊び方</h2>
+<p>基本の流れは「記録」と「挑戦」の2段階です。まず「● 記録」で自分の動きの記録を始め、スイッチの上まで歩いて止まるなど、分身に任せたい動きをして「■ 確定」すると、その動きが光の分身になって繰り返されるようになります。次に「▶ 挑戦」で分身と一緒にスタートし、分身がスイッチを踏んで扉や光の橋を開けている間に、自分は扉を通ってゴールへ向かいます。記録は1回につき最大20秒で、立ち止まって待つ時間もそのまま記録されるため、「いつ・どれだけ待つか」も解き方のうちです。</p>
+<p>分身は庭ごとに最大1〜3体まで作れ、1回の記録で1体ずつ増やしていきます。後の分身は先の分身が架けた橋を渡ることもできるので、記録の順番そのものが鍵になる庭もあります。クリア条件はゴールの光にたどり着くことで、スイッチと扉、光の橋、リフト、岩押し、鍵と錠、影の柵、入れ替えの紋、氷の床、ワープの門、回る橋、昼夜の切り替えといった仕掛けが庭ごとに増えていきます。挑戦中に自分の手で開けられる隠し宝箱がある庭もあり、取ってからゴールするとボーナスになります。</p>
+<p>操作は、PCではWASD／矢印キーで移動、Rで記録・確定、Spaceで挑戦、⌫（Backspace）で最後の分身の削除、Q/Eでカメラ回転、Z/Xやマウスホイールでズーム、Hでヒント、Escで一時停止です。スマホでは横向き画面で、左スティック（設定で左右の入れ替え可）と画面ボタンで操作し、2本指でズームできます。スマホ・PCどちらのブラウザでも遊べます。</p>
+<h2>特徴・見どころ</h2>
+<p>見どころは、協力相手が他のキャラクターではなく「過去の自分」である点です。一度試した動きが次の挑戦の助けになる仕組みは、失敗も含めて試行錯誤を楽しむパズルと相性がよいと言えます。3D表現は、空に浮かぶ庭園の島を斜め上から見下ろす視点で、カメラは90度単位で回転でき、ズームも可能です。画像・音楽・効果音はすべてプログラム生成で、庭ごとに朝・昼・夜などの光の表情が変わります。</p>
+<p>各庭には段階的に開くヒントが用意されていて、詰まったら少しずつ手がかりを増やせます。記録は「最後を削除」で1体ずつ消して撮り直したり、「分身をすべて消す」で最初から組み立て直したりでき、挑戦のやり直しも一時停止メニューから可能です。スコアはクリア1000点＋タイム最大500点（目標タイム以内で満点）＋手順最大300点（記録と挑戦の回数が最少で満点）＋隠し宝箱500点で、各庭のベスト記録の合計が累積スコアになり、称号も付きます。進行状況・ベスト記録・設定はブラウザのlocalStorageに保存されるので、同じ端末・ブラウザで続きから遊べます。</p>
+<p>実際に遊ぶ際は、まず分身がどのように動くかを観察し、自分の次の動きとどう重なるかを確かめることから始めるのがよさそうです。うまくいかない場面でも、待つ時間を変えたり記録の順番を入れ替えたりして、別の組み合わせを試せます。</p>
+<h2>こんな人におすすめ</h2>
+<p>じっくり考えて解くパズルが好きな人や、一つの問題を何度も試しながら解いていく過程を楽しめる人に向いています。分身との役割分担を考えるタイプの遊びで、制限時間で急かされることはありません（記録の20秒上限と、スコアの目標タイムがあるだけです）。難易度は庭が進むにつれて仕掛けが増えて上がっていき、最後には通常の庭をすべてクリアした人向けの難問3つが待っています。設定で画質（低・中・高）や音楽・効果音の音量、操作レイアウトも調整できます。</p>
+<h2>プレイ時間・対象の目安</h2>
+<p>全26の庭＋難問3つというボリュームで、序盤の庭は仕掛けが少なく短時間で解けますが、後半は分身2〜3体の組み合わせを考える分だけ時間がかかります。各庭にはスコアの目安になる目標タイム（1庭あたり6〜20秒）が設定されていますが、これは挑戦中の時間だけで、分身を記録する時間や考える時間は含まれません。制限時間はないので、自分のペースでじっくり解けます。まずは最初の庭で、記録と分身という仕組みが自分に合うかどうかを確かめるのがおすすめです。</p>
+<p>対象は全年齢です。全26庭＋難問3つを解き終えるまでは、数時間が目安です。</p>
+<h2>プレイはこちら</h2>
+<p>「ECHO GARDEN — 時の庭園」は、Papas Arcade で無料で公開しているゲームです。インストールは不要で、ブラウザからそのまま遊べます。</p>
+<a class="play-cta" href="https://papasneo.github.io/echo-garden/"><span><small>PLAY NOW — 無料</small><strong>ECHO GARDEN — 時の庭園で遊ぶ</strong></span><b aria-hidden="true">＋</b></a>
+    </div>
+  </section>
+  <div class="back">
+    <a class="btn btn-main" href="../"><span><small>BACK TO ARCADE</small><strong>トップへ戻る</strong></span><b aria-hidden="true">←</b></a>
+    <a class="btn btn-sub" href="../#all-games"><span><small>PLAY NOW</small><strong>ゲームで遊ぶ</strong></span><b aria-hidden="true">＋</b></a>
+  </div>
+</main>
+<footer>
+  <div class="foot-nav" role="navigation" aria-label="サイト情報">
+    <a href="../operator.html">運営者情報</a>
+    <a href="../privacy.html">プライバシーポリシー</a>
+    <a href="../contact.html">お問い合わせ</a>
+    <a href="../about.html">なぜ、ゲームを作るのか</a>
+  </div>
+  <a class="footer-brand" href="../">PAPAS ARCADE<span>PLAY YOUR CURIOSITY.</span></a>
+  <p>PAPAS ARCADE — made by Papas × ChatGPT × Claude × さとこ</p>
+</footer>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js').catch(function(){});
+</script>
+</body>
+</html>
