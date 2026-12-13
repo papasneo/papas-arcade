@@ -9,6 +9,7 @@
 <meta property="og:description" content="遊び心に、火をつける。作ったゲームを全部ここに。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://papassuper.website/">
+<link rel="canonical" href="https://papassuper.website/">
 <meta property="og:image" content="https://papassuper.website/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -21,7 +22,7 @@
 <style>
 /* =========================================================
    PAPAS ARCADE — NEON FUTURE
-   Deep-space navy/violet + pink × cyan glow (matches assets/logo.png).
+   Deep-space navy/violet + pink × cyan glow (matches assets/logo.webp).
    Mobile first (320–430px). No external fonts / CDNs / libraries.
    Animations are transform/opacity only; all off under reduced motion.
    ========================================================= */
@@ -509,7 +510,22 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
   .js .rv{opacity:1; transform:none}
   .aurora,.beam,.pt{display:none}
 }
+.site-intro{padding-top:34px;padding-bottom:8px}.site-intro p{color:var(--muted);font-size:14.5px;line-height:2;max-width:760px;overflow-wrap:anywhere}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PAPAS ARCADE",
+  "url": "https://papassuper.website/",
+  "inLanguage": "ja",
+  "description": "PAPAS ARCADE — PapasがAIと一緒に作ったゲームが全部集まる場所。タップするだけですぐ遊べる。",
+  "author": {
+    "@type": "Person",
+    "name": "ぱぱす"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -552,12 +568,12 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
         <span class="edition">COLLECTION 001—019</span>
       </div>
 
-      <!-- Logo slot: assets/logo.png is used when present;
+      <!-- Logo slot: assets/logo.webp is used when present;
            otherwise the img hides itself and the text logo below is shown. -->
       <div class="logo-slot">
         <div class="halo" aria-hidden="true"></div>
         <div class="orbit" aria-hidden="true"></div>
-        <img id="site-logo" src="assets/logo.png" alt="PAPAS ARCADE" fetchpriority="high"
+        <img id="site-logo" src="assets/logo.webp" alt="PAPAS ARCADE" fetchpriority="high"
              onerror="this.style.display='none';document.getElementById('logo-fallback').style.display='block';">
         <p class="logo-fallback" id="logo-fallback" style="display:none">PAPAS <span>ARCADE</span></p>
         <script>
@@ -666,7 +682,7 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
       <div class="game-info">
         <span class="mini-label">SESERAGI SENKI — 水の都と魔獣王</span><span class="badge-new">NEW</span>
         <h4>水の都を守れ。<br>魔獣王が待っている。</h4>
-        <p>ドラクエ風のリアルタイムアクションRPG。3人パーティ（カイ／ミラ／ジン）で城下町・フィールド・ダンジョンを進み、魔獣王ドラゴネスと「影の塔」に挑む。セーブ対応、横向き画面専用やで。</p>
+        <p>王道RPG風のリアルタイムアクションRPG。3人パーティ（カイ／ミラ／ジン）で城下町・フィールド・ダンジョンを進み、魔獣王ドラゴネスと「影の塔」に挑む。セーブ対応、横向き画面専用やで。</p>
         <div class="tags"><span>リアルタイムアクションRPG</span><span>3人パーティ</span><span>横向き専用</span><span>セーブ対応</span></div>
         <a class="button light" href="https://papasneo.github.io/seseragi-senki/">せせらぎ戦記で遊ぶ <span aria-hidden="true">＋</span></a>
         <a class="article-link" href="games/seseragi-senki.html">このゲームの紹介記事を読む <span aria-hidden="true">→</span></a>
@@ -906,6 +922,10 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
   <section class="closing">
     <span>READY FOR ONE MORE?</span>
     <a href="#past">次は、どの世界？ <b aria-hidden="true">＋</b></a>
+  </section>
+
+  <section class="section site-intro">
+    <p>Papas Arcadeは、個人制作の無料ブラウザゲーム19作を集めたポータルサイトです。インストールは不要で、スマートフォンやパソコンのブラウザからそのまま遊べます。各ゲームの紹介記事では、遊び方や対象年齢の目安、プレイ時間を確認してからプレイできます。</p>
   </section>
 
 </main>
