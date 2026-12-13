@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://arcade.papassuper.website/sitemap.xml
+Sitemap: https://papassuper.website/sitemap.xml
