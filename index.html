@@ -990,9 +990,10 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
   }, {passive:true});
 })();
 
-/* thumbnail loop videos: at most 2 playing at once (the most visible),
-   still poster for reduced-motion / save-data. Limiting concurrent decode
-   keeps phones from dropping frames / flickering in the TOP5 strip. */
+/* thumbnail loop videos: only ONE playing at a time — the card closest to
+   the centre of the viewport. Still poster for reduced-motion / save-data.
+   A single decode stream keeps phones from dropping frames, and the
+   hysteresis below stops play/pause churn while scrolling. */
 (function(){
   var vids = Array.prototype.slice.call(document.querySelectorAll('video.thumb-video'));
   if (!vids.length) return;
@@ -1003,29 +1004,59 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
     return;
   }
   if (!('IntersectionObserver' in window)) return;
-  var MAX_PLAYING = 2;
-  var ratio = new Map(), scrolling = false, scrollTimer = null;
+  var ratio = new Map(), scrolling = false, scrollTimer = null, current = null;
+  function centreDist(v){
+    var r = v.getBoundingClientRect();
+    var dx = (r.left + r.width / 2) - window.innerWidth / 2;
+    var dy = (r.top + r.height / 2) - window.innerHeight / 2;
+    return Math.sqrt(dx * dx + dy * dy);
+  }
+  function eligible(v){ return (ratio.get(v) || 0) >= 0.3; }
   function refresh(){
-    var ranked = vids.filter(function(v){ return (ratio.get(v) || 0) >= 0.35; })
-                     .sort(function(a,b){ return ratio.get(b) - ratio.get(a); });
+    if (document.hidden){
+      vids.forEach(function(v){ if (!v.paused) v.pause(); });
+      return;
+    }
+    /* while scrolling, never switch: keep the current video playing as long
+       as any part of it is on screen, so scrolling does not trigger a
+       play/pause cycle on every card that passes by */
+    if (scrolling && current && (ratio.get(current) || 0) > 0){
+      vids.forEach(function(v){ if (v !== current && !v.paused) v.pause(); });
+      if (current.paused){ var p0 = current.play(); if (p0 && p0.catch) p0.catch(function(){}); }
+      return;
+    }
+    var ranked = vids.filter(eligible)
+                     .sort(function(a,b){ return centreDist(a) - centreDist(b); });
+    var next = ranked.length ? ranked[0] : null;
+    /* hysteresis: the playing video keeps its slot unless the challenger is
+       at least 140px closer to the centre, or it is no longer eligible */
+    if (current && next && current !== next && eligible(current) &&
+        centreDist(next) > centreDist(current) - 140){
+      next = current;
+    }
+    current = next;
     vids.forEach(function(v){
-      var shouldPlay = !scrolling && !document.hidden &&
-                       ranked.indexOf(v) !== -1 && ranked.indexOf(v) < MAX_PLAYING;
-      if (shouldPlay){
+      if (v === next){
         if (v.paused){ var p = v.play(); if (p && p.catch) p.catch(function(){}); }
       } else if (!v.paused) v.pause();
     });
   }
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(e){ ratio.set(e.target, e.isIntersecting ? e.intersectionRatio : 0); });
-    refresh();
+    /* a video that has scrolled fully off screen stops at once, even
+       mid-scroll; switching to the next card still waits for settle */
+    if (current && (ratio.get(current) || 0) === 0){
+      if (!current.paused) current.pause();
+      current = null;
+    }
+    if (!scrolling) refresh();
   }, {threshold:[0,0.2,0.35,0.5,0.7,0.9,1]});
   vids.forEach(function(v){ io.observe(v); });
-  /* pause during scroll so decode does not fight the compositor */
+  /* re-rank only once scrolling has settled for 300ms */
   window.addEventListener('scroll', function(){
-    if (!scrolling){ scrolling = true; refresh(); }
+    scrolling = true;
     clearTimeout(scrollTimer);
-    scrollTimer = setTimeout(function(){ scrolling = false; refresh(); }, 160);
+    scrollTimer = setTimeout(function(){ scrolling = false; refresh(); }, 300);
   }, {passive:true});
   document.addEventListener('visibilitychange', refresh);
 })();
