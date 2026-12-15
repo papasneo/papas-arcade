@@ -1,4 +1,4 @@
-const CACHE = 'papas-arcade-v37';
+const CACHE = 'papas-arcade-v38';
 const ASSETS = ['./', './index.html', './about.html', './privacy.html', './operator.html', './contact.html', './games.json', './manifest.json',
   './icon-192.png', './icon-512.png', './assets/logo.webp', './assets/og.jpg',
   './assets/patapata-satoko.jpg', './assets/satoko-fever.jpg', './assets/tokimeki.jpg', './assets/juicy-plum.jpg',
