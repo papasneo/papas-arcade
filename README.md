@@ -9,7 +9,7 @@ Papas が AI と一緒に作ったゲームを置くホームページ。綴り�
 | 区分 | ゲーム | URL |
 | --- | --- | --- |
 | イチオシ | ぱたぱたさとこ | https://papasneo.github.io/patapata-satoko/ |
-| 開発中（画像のみ紹介） | ときめきさとこメモリアル | https://papasneo.github.io/tokimeki-satoko/ |
+| 恋愛シミュレーション | ときめきさとこメモリアル | https://papasneo.github.io/tokimeki-satoko/ |
 | 過去のゲーム達 | ペンペンレース / ぴたっと便 3D（パズル） / ぱぱずぱずるさばいばーず / BREAK SURVIVOR（シューティング） / Adaptive Hunter / BOMB SURVIVOR / 余命100歩 / LAST WARD / 隣、来る？ / electoral-teal（タイトル未確認） | 各ゲームの詳細は games.json |
 
 各ゲームのタイトル・説明は、実際のページから取得したものだけを使う（捏造しない）。

@@ -346,24 +346,6 @@ h2{
 }
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.6}}
 
-/* ---------- in development (image + 開発中 only) ---------- */
-.dev-card{
-  position:relative; overflow:hidden; border-radius:24px; max-width:860px;
-  border:1.5px solid rgba(255,190,80,.55); box-shadow:0 0 40px -14px rgba(255,170,60,.7);
-}
-.dev-card img{width:100%; aspect-ratio:16/9; object-fit:cover; filter:saturate(.85) brightness(.9)}
-.dev-card::after{ /* hologram scan line */
-  content:""; position:absolute; left:0; right:0; top:0; height:30%; pointer-events:none;
-  background:linear-gradient(180deg,transparent,rgba(255,200,120,.16) 85%,rgba(255,230,180,.5) 100%);
-  animation:scan 3.6s ease-in-out infinite;
-}
-@keyframes scan{0%{transform:translateY(-100%)}100%{transform:translateY(340%)}}
-.ribbon{
-  position:absolute; top:20px; right:-48px; z-index:2; transform:rotate(38deg);
-  padding:7px 54px; font-size:14px; font-weight:900; letter-spacing:.3em; color:#fff;
-  background:linear-gradient(90deg,#ffb020,#ff3f6c); box-shadow:0 0 20px rgba(255,120,60,.8);
-}
-
 /* ---------- past games grid ---------- */
 .grid{display:grid; grid-template-columns:minmax(0,1fr); gap:18px; counter-reset:past}
 .card{
@@ -762,15 +744,27 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
     </article>
   </section>
 
-  <section class="section" id="dev">
+  <section class="section" id="tokimeki">
     <div class="section-head">
-      <div><span class="eyebrow">IN DEVELOPMENT</span><h2>開発中<span class="count">01</span></h2></div>
-      <p>鋭意制作中。完成までもうちょっと待っててね。</p>
+      <div><span class="eyebrow">LOVE SIMULATION</span><h2>ときめきさとこメモリアル<span class="count">01</span></h2></div>
+      <p>同僚のさとことの24ターン。恋愛シミュレーション、公開中やで。</p>
     </div>
-    <!-- ときめきさとこメモリアル: image + 開発中 label ONLY (user instruction) -->
-    <article class="dev-card" data-genre="シミュレーション">
-      <span class="ribbon">開発中</span>
-      <img src="assets/tokimeki.jpg" alt="ときめきさとこメモリアル（開発中）" loading="lazy">
+    <article class="game-card game-pink" data-genre="その他">
+      <div class="game-visual">
+        <img class="game-screenshot" src="assets/tokimeki.jpg" alt="ときめきさとこメモリアルのゲーム画面" loading="lazy">
+        <div class="game-title">
+          <span class="game-number">LOVE SIMULATION</span>
+          <h3>ときめきさとこメモリアル</h3>
+        </div>
+      </div>
+      <div class="game-info">
+        <span class="mini-label">TOKIMEKI SATOKO MEMORIAL</span><span class="badge-new">NEW</span>
+        <h4>同僚のさとこに、<br>ときめく24ターン。</h4>
+        <p>同じ職場の同僚・さとこをヒロインにした恋愛シミュレーション。名前入力式の主人公で24ターンを過ごし、能力パラメータ5種と「ときめき度」を育ててエンディング6種を目指す。全ボイス入り、対戦では本物のぱたぱたさとこ／さとこフィーバーで勝負。</p>
+        <div class="tags"><span>恋愛シミュレーション</span><span>24ターン</span><span>エンディング6種</span><span>全ボイス</span></div>
+        <a class="button light" href="https://papasneo.github.io/tokimeki-satoko/">ときめきさとこメモリアルで遊ぶ <span aria-hidden="true">＋</span></a>
+        <a class="article-link" href="games/tokimeki-satoko.html">このゲームの紹介記事を読む <span aria-hidden="true">→</span></a>
+      </div>
     </article>
   </section>
 
