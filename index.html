@@ -200,6 +200,16 @@ h1 i{
 .hero-bottom p{color:#cfcbef; font-size:14.5px}
 .hero-cta{display:flex; flex-wrap:wrap; gap:12px; margin-top:22px}
 .hero-cta>*{flex:1 1 220px; min-width:0}
+/* promo video: muted autoplay loop, tap for sound from the start */
+.promo{position:relative; max-width:880px; margin:30px auto 0; border-radius:18px; overflow:hidden;
+  border:1px solid rgba(255,63,164,.45); background:#05040f;
+  box-shadow:0 18px 50px -18px rgba(255,63,164,.55),0 0 0 1px rgba(255,255,255,.06) inset}
+.promo video{display:block; width:100%; max-width:100%; aspect-ratio:16/9; object-fit:cover; background:#05040f; transform:translateZ(0)}
+.promo-sound{position:absolute; right:12px; bottom:12px; display:inline-flex; align-items:center; gap:7px;
+  padding:9px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.35); cursor:pointer;
+  background:rgba(8,6,24,.72); color:#fff; font-size:12.5px; font-weight:800; line-height:1;
+  -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); touch-action:manipulation}
+.promo-sound[hidden]{display:none}
 
 /* buttons */
 .button,.play,.why-link{
@@ -571,6 +581,11 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
           <a class="button lime" href="#featured">作品を見つける <span aria-hidden="true">＋</span></a>
           <a class="why-link" href="about.html"><span><small>STORY — WHY I MAKE GAMES</small>なぜ、ゲームを作るのか</span><b aria-hidden="true">→</b></a>
         </div>
+      </div>
+
+      <div class="promo" id="promo">
+        <video id="promo-video" src="assets/promo-satoko.mp4" poster="assets/promo-satoko.jpg" muted loop playsinline autoplay preload="metadata" disablepictureinpicture aria-label="さとこが案内するPAPAS ARCADEの宣伝動画"></video>
+        <button class="promo-sound" id="promo-sound" type="button">🔊 タップで音あり再生</button>
       </div>
 
       <div class="top5-label" aria-hidden="true"><span><b>TOP 5</b> — PICK UP</span><span>SWIPE →</span></div>
@@ -1007,6 +1022,60 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
   }, {passive:true});
 })();
 
+/* promo video: muted autoplay loop while on screen; tap = sound from start.
+   Still poster for reduced-motion / save-data (same rule as thumbnails).
+   While it is on screen it owns the single decode stream: thumbnails yield. */
+(function(){
+  var v = document.getElementById('promo-video');
+  var btn = document.getElementById('promo-sound');
+  if (!v) return;
+  var still = matchMedia('(prefers-reduced-motion: reduce)').matches ||
+              (navigator.connection && navigator.connection.saveData);
+  window.__promoVisible = false;
+  if (still){
+    v.removeAttribute('autoplay'); v.removeAttribute('src'); v.preload = 'none'; v.load();
+    /* poster stays; tapping still lets the user watch with sound */
+    if (btn) btn.addEventListener('click', function(){
+      v.src = 'assets/promo-satoko.mp4'; v.muted = false; v.currentTime = 0;
+      var p = v.play(); if (p && p.catch) p.catch(function(){});
+      btn.hidden = true;
+    });
+    return;
+  }
+  function playMuted(){
+    if (!v.muted) return; /* user turned sound on: never re-mute */
+    var p = v.play(); if (p && p.catch) p.catch(function(){});
+  }
+  if ('IntersectionObserver' in window){
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        window.__promoVisible = e.isIntersecting && e.intersectionRatio >= 0.35;
+        if (window.__promoVisible){
+          document.querySelectorAll('video.thumb-video').forEach(function(t){
+            if (!t.paused) t.pause();
+          });
+          playMuted();
+        } else if (!v.paused && v.muted){
+          v.pause();
+        }
+      });
+    }, {threshold:[0,0.35,0.6]}).observe(v);
+  } else {
+    playMuted();
+  }
+  document.addEventListener('visibilitychange', function(){
+    if (document.hidden){ if (!v.paused) v.pause(); }
+    else if (window.__promoVisible) playMuted();
+  });
+  function soundOn(){
+    v.muted = false; v.currentTime = 0;
+    var p = v.play(); if (p && p.catch) p.catch(function(){});
+    if (btn) btn.hidden = true;
+  }
+  if (btn) btn.addEventListener('click', soundOn);
+  v.addEventListener('click', function(){ if (v.muted) soundOn(); });
+})();
+
 /* thumbnail loop videos: only ONE playing at a time — the card closest to
    the centre of the viewport. Still poster for reduced-motion / save-data.
    A single decode stream keeps phones from dropping frames, and the
@@ -1030,6 +1099,11 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
   }
   function eligible(v){ return (ratio.get(v) || 0) >= 0.3; }
   function refresh(){
+    if (window.__promoVisible){
+      vids.forEach(function(v){ if (!v.paused) v.pause(); });
+      current = null;
+      return;
+    }
     if (document.hidden){
       vids.forEach(function(v){ if (!v.paused) v.pause(); });
       return;
