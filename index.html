@@ -585,7 +585,7 @@ video.thumb-video{transform:translateZ(0); backface-visibility:hidden}
       </div>
 
       <div class="promo" id="promo">
-        <video id="promo-video" src="assets/promo-satoko.mp4" poster="assets/promo-satoko.jpg" muted loop playsinline autoplay preload="metadata" disablepictureinpicture aria-label="さとこが案内するPAPAS ARCADEの宣伝動画"></video>
+        <video id="promo-video" src="assets/promo-satoko-v8.mp4" poster="assets/promo-satoko-v8.jpg" muted loop playsinline autoplay preload="metadata" disablepictureinpicture aria-label="さとこが案内するPAPAS ARCADEの宣伝動画"></video>
         <button class="promo-sound" id="promo-sound" type="button">🔊 タップで音あり再生</button>
       </div>
 
@@ -1037,7 +1037,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
     v.removeAttribute('autoplay'); v.removeAttribute('src'); v.preload = 'none'; v.load();
     /* poster stays; tapping still lets the user watch with sound */
     if (btn) btn.addEventListener('click', function(){
-      v.src = 'assets/promo-satoko.mp4'; v.muted = false; v.currentTime = 0;
+      v.src = 'assets/promo-satoko-v8.mp4'; v.muted = false; v.currentTime = 0;
       var p = v.play(); if (p && p.catch) p.catch(function(){});
       btn.hidden = true;
     });
